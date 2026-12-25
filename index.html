@@ -11,8 +11,8 @@
 <body>
 <header>
 <h1>Cobblemon Server di Vitreous</h1>
-<p class="agg">Sito aggiornato il <!--ORA--><time datetime="2026-12-24T18:42">24 dicembre 2026 alle 18:42</time><!--/ORA-->. Il server usa Cobblemon 1.8.4 e Fabric 0.20.1.</p>
-<p>Minecraft con i Pokémon, fra amici. Se è la prima volta, parti dall'installazione qui sotto. Se giocavi già prima del 24 dicembre 2026, <a href="#aggiorna">aggiorna le mod</a> o non riuscirai a entrare. L'indirizzo del server non è scritto qui: chiedilo a chi ti ha invitato o su <a href="https://discord.gg/3aMVFbN3Ga">Discord</a>.</p>
+<p class="agg">Sito aggiornato il <!--ORA--><time datetime="2026-12-25T09:17">25 dicembre 2026 alle 09:17</time><!--/ORA-->. Il server usa Cobblemon 1.8.4 e Fabric 0.20.1.</p>
+<p>Minecraft con i Pokémon, fra amici. Se è la prima volta, parti dall'installazione qui sotto. Se giocavi già prima del 25 dicembre 2026, <a href="#aggiorna">aggiorna le mod</a> o non riuscirai a entrare. L'indirizzo del server non è scritto qui: chiedilo a chi ti ha invitato o su <a href="https://discord.gg/3aMVFbN3Ga">Discord</a>.</p>
 <nav aria-label="Sezioni"><a href="#installa">Installazione</a><a href="#aggiorna">Avevo già installato</a><a href="#faq">Domande frequenti</a><a href="#negozio">Prezzi</a><a href="#file">Singoli file</a><a href="https://discord.gg/3aMVFbN3Ga">Discord</a></nav>
 </header>
 <main>
@@ -67,15 +67,18 @@ Non toccare il resto. Se la casella è vuota, scrivi solo quello.</li>
 <p class="did">"Altre opzioni" è in basso a destra; la casella compare sotto. Nome, versione e risoluzione qui sono solo un esempio: lascia i tuoi.</p>
 </li>
 <li><h3>Scarica tutte le mod</h3>
+<p>Sono due download: quasi tutto col pulsante, più <strong>un file a mano</strong>, perché il suo sito non permette al pulsante di prenderlo. Senza quel file non si entra nel server.</p>
 <ol>
-<li>Premi il pulsante e lascia aperta questa pagina finché non dice "Fatto". Ricevi un solo file, <strong>cobblemon-server.zip</strong>, con tutte le mod e i pacchetti grafici.
+<li>Premi il pulsante e lascia aperta questa pagina finché non dice "Fatto". Ricevi un solo file, <strong>cobblemon-server.zip</strong>, con i pacchetti grafici e tutte le mod tranne una.
 <p><button id="tutto" type="button">Scarica tutto</button></p>
 <progress id="barra" max="1" value="0" aria-label="Avanzamento del download" hidden></progress>
 <p id="stato" role="status"></p>
 <noscript><p>Il pulsante richiede JavaScript. In alternativa scarica i <a href="#file">singoli file</a>.</p></noscript></li>
+<li id="a-mano"><strong>Scarica a mano la mod che manca:</strong> <a href="https://github.com/Pikaahhh/cobblemon-raid-den-plus/releases/download/v0.2.0%2Bhotfix/cobblemon-raid-den-plus-fabric-0.2.0%2Bhotfix.jar">scarica Raid Den Plus</a> (16 MB). Se il browser dice che il file può essere pericoloso, scegli <strong>Conserva</strong>. Non aprirlo.</li>
 <li>Apri la cartella <strong>Download</strong> del computer e trova <strong>cobblemon-server.zip</strong>. Windows: tasto destro → <strong>Estrai tutto</strong> → <strong>Estrai</strong>. Mac: doppio clic; se trovi già la cartella <strong>cobblemon-server</strong>, il Mac l'ha fatto da solo.</li>
+<li>Sempre in <strong>Download</strong> trova <strong>cobblemon-raid-den-plus-fabric-0.2.0+hotfix.jar</strong> e spostalo dentro <strong>cobblemon-server → mods</strong>, insieme agli altri.</li>
 </ol>
-<p class="ok"><strong>Se è andata bene</strong> hai una cartella <strong>cobblemon-server</strong> con dentro due cartelle: <strong>mods</strong> e <strong>resourcepacks</strong>. Dentro resourcepacks ci sono altri zip: <strong>non aprirli</strong>, devono restare così.</p>
+<p class="ok"><strong>Se è andata bene</strong> hai una cartella <strong>cobblemon-server</strong> con dentro due cartelle: <strong>mods</strong>, con 47 file, e <strong>resourcepacks</strong>, con 8. Dentro resourcepacks ci sono altri zip: <strong>non aprirli</strong>, devono restare così.</p>
 </li>
 <li id="cartella"><h3>Mettile nella cartella del gioco</h3>
 <ol>
@@ -83,17 +86,19 @@ Non toccare il resto. Se la casella è vuota, scrivi solo quello.</li>
 <img src="img/cartella.png" width="202" height="58" loading="lazy" alt="L'icona della cartella subito a destra del pulsante verde Gioca"></li>
 <li>Se c'è già una cartella <strong>mods</strong> con dei file, spostali sulla scrivania: deve essere vuota.</li>
 <li>In un'altra finestra apri <strong>Download → cobblemon-server → mods</strong>, seleziona tutto e copia. Torna alla finestra del gioco e incolla nella cartella <strong>mods</strong> del gioco. Se non c'è, creala con questo nome esatto.</li>
-<li>Fai lo stesso con <strong>resourcepacks</strong>. Se nel gioco ce ne sono di vecchi, lasciali.</li>
+<li>Fai lo stesso con <strong>resourcepacks</strong>. Se nel gioco ce ne sono di vecchi, lasciali, tranne <strong>ATM x MSD</strong>: se c'è, cancellalo.</li>
 </ol>
-<p class="ok"><strong>Se è andata bene:</strong> seleziona tutto dentro <strong>mods</strong> del gioco e in basso leggi 44 elementi; in <strong>resourcepacks</strong> ce ne sono almeno 9. Su Mac, se non vedi il numero, scegli in alto <strong>Vista → Mostra barra di stato</strong>.</p>
+<p class="ok"><strong>Se è andata bene:</strong> seleziona tutto dentro <strong>mods</strong> del gioco e in basso leggi 47 elementi (se sono 46, manca il file da <a href="#a-mano">scaricare a mano</a>); in <strong>resourcepacks</strong> ce ne sono almeno 8. Su Mac, se non vedi il numero, scegli in alto <strong>Vista → Mostra barra di stato</strong>.</p>
 </li>
-<li><h3>Avvia il gioco e sistema due opzioni</h3>
+<li><h3>Avvia il gioco e sistema tre opzioni</h3>
 <ol>
 <li>Nel launcher premi <strong>Gioca</strong> sulla riga <strong>fabric-loader</strong>. Se avvisa che il gioco è modificato, conferma. Il primo avvio può durare alcuni minuti. Se si chiude da solo, riprova; se continua, ricontrolla il passo 3.</li>
-<li>Nel gioco apri <strong>Opzioni → Pacchetti di risorse</strong>. A sinistra ci sono i 9 pacchetti che hai copiato: 201Trainers, ATM x MSD, Cobblemon Classic Grass, Cobblemon Interface Modded, Cobblemon Interface, E19 Cobblemon Minimap Icons, Faithful 32x, RCT Trainers+ e animated-items. Passa col mouse sull'icona di ognuno e premi la freccia: si sposta a destra. Se dice che è per un'altra versione, premi <strong>Sì</strong>. L'ordine non conta. Gli altri nomi in elenco arrivano dalle mod: lasciali dove sono. Alla fine premi <strong>Fatto</strong> e aspetta la barra di caricamento, anche un minuto.
-<img src="img/pacchetti.png" width="800" height="650" loading="lazy" alt="Schermata Pacchetti di risorse: a sinistra i pacchetti disponibili, con la freccia sull'icona, a destra quelli già selezionati"></li>
+<li>Nel gioco apri <strong>Opzioni → Pacchetti di risorse</strong>. A sinistra ci sono gli 8 pacchetti che hai copiato: 201Trainers, Cobblemon Classic Grass, Cobblemon Interface Modded, Cobblemon Interface, E19 Cobblemon Minimap Icons, Faithful 32x, RCT Trainers+ e animated-items. Passa col mouse sull'icona di ognuno e premi la freccia: si sposta a destra. Se dice che è per un'altra versione, premi <strong>Sì</strong>. L'ordine non conta. Gli altri nomi in elenco arrivano dalle mod: lasciali dove sono. Alla fine premi <strong>Fatto</strong> e aspetta la barra di caricamento, anche un minuto.
+<img src="img/pacchetti.png" width="800" height="650" loading="lazy" alt="Schermata Pacchetti di risorse: a sinistra i pacchetti disponibili, con la freccia sull'icona, a destra quelli già selezionati">
+<p class="did">Nell'immagine c'è ancora ATM x MSD: ora è una mod, quindi quel file zip non ci deve più essere.</p></li>
 <li>Apri <strong>Opzioni → Comandi → Assegnazione tasti</strong> e scorri fino in fondo, al gruppo <strong>Xaero's World Map</strong>. Clicca il tasto accanto a <strong>Open World Map</strong> e premi <kbd>N</kbd>. Serve a lasciare <kbd>M</kbd> alla squadra Pokémon. Se la scritta resta rossa va bene lo stesso.
 <img src="img/tasto-mappa.png" width="700" height="359" loading="lazy" alt="Assegnazione dei tasti, in fondo: gruppo Xaero's World Map, riga Open World Map con il tasto M da cambiare"></li>
+<li id="tasto-y">Nello stesso elenco, poco più su, trova il gruppo <strong>Xaero's Minimap</strong>. Clicca il tasto accanto a <strong>Impostazioni Minimappa</strong> (di solito <kbd>Y</kbd>) e premi <kbd>Esc</kbd>: deve restare scritto <strong>Nessuno</strong>. Serve a lasciare <kbd>Y</kbd> alla cattura nei raid.</li>
 </ol>
 </li>
 <li><h3>Entra nel server</h3>
@@ -102,12 +107,26 @@ Non toccare il resto. Se la casella è vuota, scrivi solo quello.</li>
 <li>In "Indirizzo del server" scrivi quello che ti hanno dato. Deve finire con <code>:40000</code>: se non c'è già, aggiungilo tu. Il risultato è <code>urlsito:40000</code>, con l'indirizzo vero al posto di "urlsito" e senza spazi. Premi <strong>Fatto</strong>.
 <img src="img/aggiungi-server.png" width="440" height="490" loading="lazy" alt="Schermata per aggiungere il server, con urlsito:40000 nella casella Indirizzo del server"></li>
 <li>Seleziona il server e premi <strong>Entra nel server</strong>.</li>
+<li>La prima volta il gioco chiede "Which H&amp;W mode would you like to play?". Scegli <strong>Standard</strong> o <strong>Progression</strong> e premi <strong>Confirm</strong>. Pensaci bene: poi la può cambiare solo un operatore del server. La differenza è spiegata in <a href="#iperspazio">Che cos'è l'iperspazio</a>.</li>
 </ol>
 <p class="ok"><strong>Fatto!</strong> Le prossime volte basta il launcher: riga <strong>fabric-loader</strong> → <strong>Gioca</strong> → Multigiocatore. Ora vedi <a href="#inizio">come si comincia a giocare</a>.</p>
 </li>
 </ol>
 <h2 id="aggiorna">Avevo già installato: come aggiorno</h2>
-<p>Dal 24 dicembre 2026 il server usa Cobblemon 1.8.4: con le mod vecchie non si entra. Pokémon, soldi e oggetti sono sul server e non si toccano. Ci vuole circa un quarto d'ora.</p>
+<p>Dal 25 dicembre 2026 ci sono tre mod nuove: <strong>senza, non si entra nel server</strong>. Pokémon, soldi e oggetti sono sul server e non si toccano. Apri la <a href="#cartella">cartella del gioco</a>, poi <strong>mods</strong>, e cerca il file <strong>Cobblemon-fabric-1.8.4+1.21.1.jar</strong>:</p>
+<ul><li>c'è: hai già fatto l'aggiornamento del 24 dicembre. Segui <a href="#aggiorna-breve">l'aggiornamento breve</a>;</li><li>non c'è, o non sei sicuro: segui <a href="#aggiorna-tutto">l'aggiornamento completo</a>.</li></ul>
+<h3 id="aggiorna-breve">Aggiornamento breve: ho già Cobblemon 1.8.4</h3>
+<ol>
+<li>Chiudi Minecraft.</li>
+<li><strong>Togli un file.</strong> Nella <a href="#cartella">cartella del gioco</a> apri <strong>resourcepacks</strong> e cancella <strong>ATM x MSD [v5.0].zip</strong>. Ora è una mod: il vecchio zip e il file nuovo non vanno tenuti insieme.</li>
+<li><strong>Scarica tre file</strong> e, senza aprirli, spostali nella cartella <strong>mods</strong> del gioco. Se il browser dice che possono essere pericolosi, scegli <strong>Conserva</strong>.
+<ul><li><a href="https://cdn.modrinth.com/data/odZZdRCE/versions/qCn31XSy/ATM%20x%20MSD%20%5Bv5.0%5D.jar">ATM x MSD</a> (8 MB)</li><li><a href="https://cdn.modrinth.com/data/UdooOtFt/versions/PiR1AiaH/cobblemon-hyperspace-wormholes-2.4.0%2Bhotfix.jar">Hyperspace &amp; Wormholes</a> (54 MB)</li><li><a href="https://github.com/Pikaahhh/cobblemon-raid-den-plus/releases/download/v0.2.0%2Bhotfix/cobblemon-raid-den-plus-fabric-0.2.0%2Bhotfix.jar">Raid Den Plus</a> (16 MB)</li></ul></li>
+<li>Conta di nuovo: 47 file in <strong>mods</strong> (49 con il controller) e 8 in <strong>resourcepacks</strong>. Se ne avevi aggiunti altri tu, per esempio per gli shader, sono di più.</li>
+<li>Avvia il gioco e libera il tasto <kbd>Y</kbd>, come spiegato <a href="#tasto-y">al passo 6</a>. I pacchetti grafici restano attivi, non devi rifarli.</li>
+<li>Entra nel server e scegli <strong>Standard</strong> o <strong>Progression</strong>: <a href="#iperspazio">qui c'è la differenza</a>. Poi la può cambiare solo un operatore del server.</li>
+</ol>
+<h3 id="aggiorna-tutto">Aggiornamento completo: giocavo prima del 24 dicembre</h3>
+<p>Ci vuole circa un quarto d'ora.</p>
 <ol class="passi">
 <li><h3>Aggiorna Fabric</h3>
 <p>Chiudi gioco e launcher, poi rifai il <strong>passo 2</strong> qui sopra scegliendo il loader <strong>0.20.1</strong>. La riga <strong>fabric-loader</strong> che usavi si aggiorna da sola e tiene la memoria che avevi impostato: in <strong>Installazioni</strong> deve esserci scritto <strong>fabric-loader-0.20.1-1.21.1</strong>. Se invece è comparsa una riga nuova, d'ora in poi usa quella.</p></li>
@@ -115,23 +134,23 @@ Non toccare il resto. Se la casella è vuota, scrivi solo quello.</li>
 <p>Le mod nuove ne chiedono di più. Rifai il <strong>passo 3</strong>: se trovi <code>-Xmx2G</code> o <code>-Xmx4G</code> scrivi il numero indicato lì. Se è già 5 o più, lascialo.</p></li>
 <li><h3>Sostituisci mod e pacchetti</h3>
 <ol>
-<li>Se in <strong>Download</strong> c'è un vecchio <strong>cobblemon-server</strong>, cancellalo. Poi premi <strong>Scarica tutto</strong> al <strong>passo 4</strong> ed estrai lo zip.</li>
+<li>Se in <strong>Download</strong> c'è un vecchio <strong>cobblemon-server</strong>, cancellalo. Poi rifai tutto il <strong>passo 4</strong>, compreso il file da scaricare a mano.</li>
 <li>Apri la <a href="#cartella">cartella del gioco</a>. Sposta sulla scrivania <strong>tutto</strong> quello che c'è in <strong>mods</strong> e in <strong>resourcepacks</strong>: le due cartelle devono restare vuote. Le altre cartelle non toccarle: in <strong>xaero</strong> c'è la tua mappa.</li>
-<li>Copia dentro i file nuovi, come al <strong>passo 5</strong>, partendo però da cartelle vuote: 44 in <strong>mods</strong> e 9 in <strong>resourcepacks</strong>.</li>
-<li>Usi il controller? Riprendi i 2 file da <a href="#controller">Gioco con il controller</a>, qui sotto: le mod diventano 46. Le altre mod vecchie lasciale fuori.</li>
+<li>Copia dentro i file nuovi, come al <strong>passo 5</strong>, partendo però da cartelle vuote: 47 in <strong>mods</strong> e 8 in <strong>resourcepacks</strong>.</li>
+<li>Usi il controller? Riprendi i 2 file da <a href="#controller">Gioco con il controller</a>, qui sotto: le mod diventano 49. Le altre mod vecchie lasciale fuori.</li>
 </ol></li>
 <li><h3>Riattiva i pacchetti</h3>
-<p>Avvia il gioco e, <strong>prima di entrare nel server</strong>, attiva i 9 pacchetti come al <strong>passo 6</strong>. Il tasto della mappa è già a posto. Poi entra come sempre.</p></li>
+<p>Avvia il gioco e, <strong>prima di entrare nel server</strong>, attiva gli 8 pacchetti come al <strong>passo 6</strong>. Il tasto della mappa è già a posto, ma <a href="#tasto-y">libera il tasto Y</a>. Poi entra come sempre e <a href="#iperspazio">scegli la modalità</a>.</p></li>
 </ol>
-<p>Cosa trovi di diverso: vedi <a href="#novita">le novità della 1.8</a>.</p>
+<p>Cosa trovi di diverso: vedi <a href="#novita">le novità</a>.</p>
 <h3>Qualcosa non va?</h3>
 <details><summary>"Connessione rifiutata", "tempo scaduto" o il server risulta offline</summary><p>Controlla l'indirizzo: niente spazi e <code>:40000</code> alla fine, una volta sola. Se è giusto, il server è probabilmente spento: chiedi a chi ti ha invitato o su <a href="https://discord.gg/3aMVFbN3Ga">Discord</a>.</p></details>
-<details><summary>Il gioco dice che mancano mod o che sono incompatibili</summary><p>In <strong>mods</strong> devono esserci i 44 file <code>.jar</code> (46 con il controller), solo quelli e nessuno doppio. La soluzione più semplice è svuotare la cartella e copiarli di nuovo. Controlla anche di aver premuto Gioca sulla riga <strong>fabric-loader</strong>.</p></details>
+<details><summary>Il gioco dice che mancano mod o che sono incompatibili</summary><p>In <strong>mods</strong> devono esserci i 47 file <code>.jar</code> (49 con il controller), solo quelli e nessuno doppio. Se sono 46, manca quasi certamente <a href="#a-mano">Raid Den Plus</a>, che si scarica a mano. In <strong>resourcepacks</strong> non deve esserci lo zip di <strong>ATM x MSD</strong>. La soluzione più semplice è svuotare la cartella e copiarli di nuovo. Controlla anche di aver premuto Gioca sulla riga <strong>fabric-loader</strong>.</p></details>
 <details><summary>Il gioco parte ma non vedo le mod o i Pokémon</summary><p>Hai avviato la versione normale. Nel launcher scegli la riga <strong>fabric-loader</strong>. Se è quella giusta, i <code>.jar</code> non sono direttamente dentro <strong>mods</strong>: forse sono finiti in una sottocartella.</p></details>
 <details><summary>Il gioco si chiude mentre attivo i pacchetti</summary><p>È finita la memoria: ricontrolla il passo 3, almeno <code>-Xmx5G</code>. Poi riapri il gioco e attivali di nuovo dal menù principale, non mentre sei nel server.</p></details>
 <details><summary>Il gioco va a scatti o si chiude</summary><p>Ricontrolla il passo 3. Chiudi browser e altri programmi pesanti mentre giochi.</p></details>
 <details><summary>Fabric non si apre o chiede Java</summary><p>Installa <a href="https://www.java.com/it/download/manual.jsp">Java</a> e riprova.</p></details>
-<details id="controller"><summary>Gioco con il controller</summary><p>Aggiungi in <strong>mods</strong> questi 2 file: <a href="https://github.com/MrCrayfish/Controllable/releases/download/v1.21.1-0.25.3/controllable-fabric-1.21.1-0.25.3-release.jar">Controllable</a> e <a href="https://github.com/MrCrayfish/Framework/releases/download/v1.21.1-0.13.5/framework-fabric-1.21.1-0.13.5-signed.jar">Framework</a>. Le mod diventano 46. Le opzioni della minimappa si aprono con <kbd>Y</kbd>.</p></details>
+<details id="controller"><summary>Gioco con il controller</summary><p>Aggiungi in <strong>mods</strong> questi 2 file: <a href="https://github.com/MrCrayfish/Controllable/releases/download/v1.21.1-0.25.3/controllable-fabric-1.21.1-0.25.3-release.jar">Controllable</a> e <a href="https://github.com/MrCrayfish/Framework/releases/download/v1.21.1-0.13.5/framework-fabric-1.21.1-0.13.5-signed.jar">Framework</a>. Le mod diventano 49.</p></details>
 <p>Ancora bloccato? Scrivi su <a href="https://discord.gg/3aMVFbN3Ga">Discord</a> a che passo sei e allega uno screenshot dell'errore.</p>
 </section>
 <section id="faq">
@@ -160,12 +179,23 @@ Non toccare il resto. Se la casella è vuota, scrivi solo quello.</li>
 <details class="q" data-k="craft ricette item costruire"><summary>Come ottengo gli oggetti?</summary>
 <p>Trovi tutto sulla <a href="https://wiki.cobblemon.com/index.php/Main_Page">wiki di Cobblemon</a>.</p>
 </details>
-<details class="q" id="novita" data-k="novità novita aggiornamento aggiornato aggiornare 1.8 versione cambiato sparito fotocamera snapdex snap avanzamenti progressi dyna apple"><summary>Cosa è cambiato con la 1.8?</summary>
+<details class="q" id="novita" data-k="novità novita nuovo nuove aggiornamento aggiornato aggiornare 1.8 versione cambiato sparito fotocamera snapdex snap avanzamenti progressi dyna apple"><summary>Cosa è cambiato di recente?</summary>
+<p><strong>25 dicembre 2026</strong></p>
+<ul><li>C'è un posto nuovo da esplorare: <a href="#iperspazio">l'iperspazio</a>.</li><li>I <a href="#raid">raid</a> sono tutti nuovi: lotte e premi diversi. Al posto dei soldi danno monete antiche da vendere.</li><li>Nessun leggendario che ha un monumento si incontra selvatico, neanche Regice: vedi <a href="#leggendari">dove sono i leggendari</a>.</li></ul>
+<p><strong>24 dicembre 2026, con Cobblemon 1.8</strong></p>
 <ul><li>Le <strong>MT ufficiali</strong> di Cobblemon si affiancano a quelle che avevamo: vedi <a href="#mt">come funzionano</a>.</li><li>Ci sono i <strong>Pokémon Alfa</strong>: attaccano sempre, anche se non li provochi.</li><li>Non ci sono più <strong>Fotocamera</strong>, <strong>Snapdex</strong> e <strong>Dyna Apple</strong>. Se ne avevi, scrivilo su <a href="https://discord.gg/3aMVFbN3Ga">Discord</a>.</li><li>Gli <strong>obiettivi di Cobblemon</strong> (tasto <kbd>L</kbd>) ripartono da zero. Pokémon, livelli, soldi e allenatori battuti restano.</li><li>Nelle zone mai esplorate le palestre sono più rare di prima.</li></ul>
 </details>
 <h3>Mondo ed esplorazione</h3>
-<details class="q" data-k="leggendario raro mewtwo monumento spawn coordinate"><summary>Dove sono i leggendari?</summary>
-<p>Lontano: a più di 5000 blocchi dal punto di partenza del mondo, che è a X -48, Z 144. Premi <kbd>F3</kbd> e leggi la riga "XYZ": quando X o Z supera 5000 (o -5000) sei nella zona giusta. Lì trovi i monumenti e i minerali per megaevoluzioni, tera e simili.</p><p>Ogni leggendario ha il suo monumento e le sue condizioni: le trovi nella <a href="https://legendary-monuments.gitbook.io/legendary-monuments-wiki">wiki di Legendary Monuments</a> (in inglese).</p>
+<details class="q" id="leggendari" data-k="leggendario raro mewtwo monumento spawn coordinate selvatici"><summary>Dove sono i leggendari?</summary>
+<p>Lontano: a più di 5000 blocchi dal punto di partenza del mondo, che è a X -48, Z 144. Premi <kbd>F3</kbd> e leggi la riga "XYZ": quando X o Z supera 5000 (o -5000) sei nella zona giusta. Lì trovi i monumenti e i minerali per megaevoluzioni, tera e simili.</p><ul><li><strong>Quelli con un monumento</strong> non si incontrano selvatici: vai al loro monumento e rispetta le condizioni scritte nella <a href="https://legendary-monuments.gitbook.io/legendary-monuments-wiki">wiki di Legendary Monuments</a> (in inglese).</li><li><strong>Alcuni degli altri</strong>, per esempio Rayquaza, Groudon e Kyogre, possono apparire selvatici, ma sono rari.</li><li>Altri ancora si trovano viaggiando <a href="#iperspazio">nell'iperspazio e nei varchi</a>.</li></ul>
+</details>
+<details class="q" id="iperspazio" data-k="iperspazio ultraspazio hyperspace wormhole wormholes varco varchi distorsione distortion splicer hoopa necrozma cosmog ultracreature standard progression modalità h&amp;w"><summary>Che cos'è l'iperspazio? Scelgo Standard o Progression?</summary>
+<p>È un'isola a tempo dove trovi Pokémon forti, tre compiti da completare e delle Poké Ball sospese che contengono premi.</p>
+<p><strong>La scelta.</strong> La prima volta che entri nel server il gioco ti chiede la modalità:</p><ul><li><strong>Standard:</strong> leggendari e Ultracreature dell'iperspazio e dei varchi si possono prendere da subito;</li><li><strong>Progression:</strong> prima devi battere le Ultracreature e i boss Hoopa e Necrozma. È più lunga, quasi una storia.</li></ul><p>Dopo la conferma <strong>la può cambiare solo un operatore</strong>: se hai sbagliato, scrivi su <a href="https://discord.gg/3aMVFbN3Ga">Discord</a>.</p>
+<img src="img/modalita-hw.png" width="640" height="360" loading="lazy" alt="Schermata di scelta: Standard a sinistra, Progression a destra, pulsante Confirm in basso">
+<p><strong>Come si entra:</strong></p><ol><li>Costruisci un <strong>Distortion Splicer</strong>. Nel banco da lavoro: barra dell'End in alto a destra, Bijoupsico a metà a sinistra, pietra dell'End al centro, diamante in basso a sinistra, Bijoubuio in basso al centro. Dura 4 usi.</li><li>Esplorando trovi delle distorsioni dello spazio (<strong>Spatial Distortion</strong>). Usa lo Splicer su una di queste e attraversa l'apertura prima che si chiuda.</li></ol>
+<p>Dentro, i tuoi Pokémon salgono oltre il livello 100. Quando il tempo finisce torni fuori da solo e i livelli tornano quelli di prima: è normale.</p>
+<p><strong>I varchi</strong> (Wormhole) sono la parte più avanzata: si aprono volando su Solgaleo o Lunala e portano nell'Ultraspazio.</p>
 </details>
 <details class="q"><summary>Fin dove posso esplorare?</summary>
 <p>Dove vuoi, ma oltre gli 8000 blocchi vai con calma: il server deve generare il terreno e ci mette un po'.</p>
@@ -201,8 +231,14 @@ Non toccare il resto. Se la casella è vuota, scrivi solo quello.</li>
 <details class="q" data-k="mega tera gigamax dynamax zmove evoluzione"><summary>Ci sono megaevoluzioni, tera e gigamax?</summary>
 <p>Vedi la <a href="https://megashowdown.miraheze.org/wiki/Main_Page">wiki di Mega Showdown</a>.</p>
 </details>
-<details class="q" data-k="boss tana"><summary>Come funzionano i raid?</summary>
-<p>Vedi la <a href="https://github.com/necro50n3/cobblemon-raiddens/wiki">wiki di Raid Dens</a>.</p>
+<details class="q" id="raid" data-k="raid boss tana tane tera max catturare catch monete antiche doblonantico relic coin premi tasto Y"><summary>Come funzionano i raid?</summary>
+<ol><li>Cerca una <strong>tana</strong>: un cerchio di pietre da cui sale un raggio di luce. Cliccala col tasto destro: le stelle indicano la difficoltà.</li><li>Scegli <strong>Challenge Alone</strong> per giocare da solo o <strong>Challenge As A Group</strong> per invitare gli altri. Si lotta in quattro: i posti vuoti li occupano degli aiutanti. A raid iniziato non si può più entrare.</li><li>Durante la lotta non puoi usare gli strumenti della borsa.</li><li>Se vinci, il gioco chiede se vuoi catturare il Pokémon. <strong>Prendi in mano una Ball</strong> e premi <kbd>Y</kbd>. Senza Ball in mano il tasto non fa nulla.</li></ol>
+<img src="img/raid-cattura.png" width="640" height="360" loading="lazy" alt="Dopo la vittoria: Raid Success, con i pulsanti Catch, tasto Y, e Pass, tasto N">
+<p><strong>Non scollegarti mentre c'è questa domanda:</strong> perdi il premio.</p>
+<p><strong>Premi <kbd>Y</kbd> e non succede niente, o si apre la mappa?</strong> Controlla di avere una Ball in mano. Poi togli il tasto <kbd>Y</kbd> alla minimappa, come <a href="#tasto-y">al passo 6 dell'installazione</a>.</p>
+<p><strong>Premi:</strong> i raid non danno più soldi, ma monete antiche (<strong>Doblonantico</strong>, in inglese Relic Coin) da <a href="#prezzi-dove">vendere al Cobble Merchant</a>. Valgono in tutto:</p>
+<div class="tab"><table><thead><tr><th>Stelle del raid</th><th class="n">CobbleDollars</th></tr></thead><tbody><tr><td>1</td><td class="n">1.000</td></tr><tr><td>2</td><td class="n">2.000</td></tr><tr><td>3</td><td class="n">5.000</td></tr><tr><td>4</td><td class="n">10.000</td></tr><tr><td>5</td><td class="n">20.000</td></tr><tr><td>6</td><td class="n">50.000</td></tr></tbody></table></div>
+<p>Ricevi anche caramelle e altri oggetti.</p>
 </details>
 <details class="q" data-k="statistiche allenare forte caramelle"><summary>Come preparo IV ed EV per il competitivo?</summary>
 <p>Trova un venditore di IV nei villaggi, oppure metti una display case vicino a un villager: ti darà tutti gli oggetti.</p>
@@ -252,19 +288,20 @@ Non toccare il resto. Se la casella è vuota, scrivi solo quello.</li>
 <div class="griglia"><div class="tab"><table><caption>Allenamento</caption><tbody><tr><td>Caramelle IV, l'una</td><td class="n">10.000</td></tr><tr><td>Vitamine EV e Fresh Start Mochi, l'una</td><td class="n">1.800</td></tr><tr><td>Ability Patch</td><td class="n">50.000</td></tr><tr><td>Ability Capsule</td><td class="n">16.500</td></tr><tr><td>Caramella Esperienza L</td><td class="n">50.000</td></tr><tr><td>Caramella Esperienza XL</td><td class="n">150.000</td></tr></tbody></table></div>
 <div class="tab"><table><caption>Poké Ball</caption><tbody><tr><td>Poké Ball</td><td class="n">50</td></tr><tr><td>Love, Timer e Ultra Ball</td><td class="n">700</td></tr><tr><td>Dream Ball</td><td class="n">50.000</td></tr><tr><td>Poké Rod</td><td class="n">1.500</td></tr></tbody></table></div>
 <div class="tab"><table><caption>Strumenti</caption><tbody><tr><td>Tessera allenatore</td><td class="n">500</td></tr><tr><td>Libro delle ricerche</td><td class="n">500</td></tr><tr><td>Box per le medaglie</td><td class="n">200</td></tr><tr><td>Pokédex rosso</td><td class="n">700</td></tr><tr><td>PokéFinder rosso</td><td class="n">700</td></tr><tr><td>PC Pokémon</td><td class="n">700</td></tr><tr><td>Macchina di cura</td><td class="n">15.000</td></tr><tr><td>PokéNav base</td><td class="n">150.000</td></tr><tr><td>FishingNav</td><td class="n">150.000</td></tr><tr><td>Arc Phone</td><td class="n">150.000</td></tr><tr><td>Mega Stone</td><td class="n">150.000</td></tr><tr><td>Z-Crystal vuoto</td><td class="n">150.000</td></tr><tr><td>Tera Orb</td><td class="n">150.000</td></tr><tr><td>Power Spot</td><td class="n">1.500.000</td></tr></tbody></table></div>
-<div class="tab"><table><caption>Repellenti, viaggi e altro</caption><tbody><tr><td>Repellente</td><td class="n">2.000</td></tr><tr><td>Super repellente</td><td class="n">18.000</td></tr><tr><td>Repellente max</td><td class="n">150.000</td></tr><tr><td>Waystone</td><td class="n">1.000.000</td></tr><tr><td>Smeraldo</td><td class="n">300</td></tr><tr><td>Relic Coin</td><td class="n">300</td></tr><tr><td>Polvere da sparo</td><td class="n">200</td></tr><tr><td>Ominous Bottle</td><td class="n">20.000</td></tr><tr><td>Mela d'oro incantata</td><td class="n">333.000</td></tr></tbody></table></div>
-<div class="tab"><table><caption>La banca compra da te</caption><tbody><tr><td>Smeraldo</td><td class="n">200</td></tr><tr><td>Blocco di smeraldi</td><td class="n">2.000</td></tr><tr><td>Relic Coin</td><td class="n">200</td></tr><tr><td>Relic Coin Pouch</td><td class="n">2.000</td></tr><tr><td>Relic Coin Sack</td><td class="n">20.000</td></tr><tr><td>Lapislazzuli</td><td class="n">900</td></tr><tr><td>Blocco di lapislazzuli</td><td class="n">9.000</td></tr><tr><td>Lingotto d'oro</td><td class="n">1.800</td></tr><tr><td>Blocco d'oro</td><td class="n">18.000</td></tr><tr><td>Diamante</td><td class="n">148.500</td></tr><tr><td>Blocco di diamanti</td><td class="n">1.485.000</td></tr><tr><td>Frammento di netherite</td><td class="n">150.000</td></tr><tr><td>Lingotto di netherite</td><td class="n">759.000</td></tr><tr><td>Blocco di netherite</td><td class="n">8.000.000</td></tr></tbody></table></div>
+<div class="tab"><table><caption>Repellenti, viaggi e altro</caption><tbody><tr><td>Repellente</td><td class="n">2.000</td></tr><tr><td>Super repellente</td><td class="n">18.000</td></tr><tr><td>Repellente max</td><td class="n">150.000</td></tr><tr><td>Waystone</td><td class="n">1.000.000</td></tr><tr><td>Smeraldo</td><td class="n">300</td></tr><tr><td>Relic Coin (Doblonantico)</td><td class="n">300</td></tr><tr><td>Polvere da sparo</td><td class="n">200</td></tr><tr><td>Ominous Bottle</td><td class="n">20.000</td></tr><tr><td>Mela d'oro incantata</td><td class="n">333.000</td></tr></tbody></table></div>
+<div class="tab"><table><caption>La banca compra da te</caption><tbody><tr><td>Smeraldo</td><td class="n">200</td></tr><tr><td>Blocco di smeraldi</td><td class="n">2.000</td></tr><tr><td>Relic Coin (Doblonantico)</td><td class="n">200</td></tr><tr><td>Relic Coin Pouch (Sacchetto Doblonantico)</td><td class="n">2.000</td></tr><tr><td>Relic Coin Sack (Sacca Doblonantico)</td><td class="n">20.000</td></tr><tr><td>Lapislazzuli</td><td class="n">900</td></tr><tr><td>Blocco di lapislazzuli</td><td class="n">9.000</td></tr><tr><td>Lingotto d'oro</td><td class="n">1.800</td></tr><tr><td>Blocco d'oro</td><td class="n">18.000</td></tr><tr><td>Diamante</td><td class="n">148.500</td></tr><tr><td>Blocco di diamanti</td><td class="n">1.485.000</td></tr><tr><td>Frammento di netherite</td><td class="n">150.000</td></tr><tr><td>Lingotto di netherite</td><td class="n">759.000</td></tr><tr><td>Blocco di netherite</td><td class="n">8.000.000</td></tr></tbody></table></div>
 </div>
 </section>
 <section id="file">
 <h2>Singoli file</h2>
-<p>Se segui l'installazione questa parte non ti serve. Usala se ti manca un file: qui trovi la versione esatta del server, quasi tutti dal sito ufficiale delle mod. Non usare versioni più nuove, potresti non riuscire a entrare.</p>
+<p>Se segui l'installazione questa parte non ti serve. Usala se ti manca un file: qui trovi la versione esatta del server, dal sito ufficiale delle mod. Non usare versioni più nuove, potresti non riuscire a entrare.</p>
 <!--FILE-->
-<details><summary>Mod (44 file)</summary><div class="tab"><table><thead><tr><th>File</th><th>Peso</th><th>Link</th></tr></thead><tbody>
+<details><summary>Mod (47 file)</summary><div class="tab"><table><thead><tr><th>File</th><th>Peso</th><th>Link</th></tr></thead><tbody>
 <tr><td>accessories-fabric-1.1.0-beta.54+1.21.1.jar</td><td>1,1 MB</td><td><a href="https://cdn.modrinth.com/data/jtmvUHXj/versions/YZ9RWTNl/accessories-fabric-1.1.0-beta.54%2B1.21.1.jar" data-cartella="mods" data-sha1="e1165f3d5b31d4296f932ec1bc428f2a832c5def" data-byte="1103673" download="accessories-fabric-1.1.0-beta.54+1.21.1.jar">Scarica</a></td></tr>
 <tr><td>architectury-13.0.12-fabric.jar</td><td>0,6 MB</td><td><a href="https://cdn.modrinth.com/data/lhGA9TYQ/versions/WklfM1A0/architectury-13.0.12-fabric.jar" data-cartella="mods" data-sha1="40207f77dcce4b19e64d2ad8ec53ecdf53147278" data-byte="600949" download="architectury-13.0.12-fabric.jar">Scarica</a></td></tr>
 <tr><td>asymmetricbattles-fabric-1.5.8+1.21.1.jar</td><td>1,4 MB</td><td><a href="https://cdn.modrinth.com/data/sI88vVWl/versions/Nv17Awzr/asymmetricbattles-fabric-1.5.8%2B1.21.1.jar" data-cartella="mods" data-sha1="76f1bcd76d19a17e38c7e4c799337a9814e5b1d3" data-byte="1416128" download="asymmetricbattles-fabric-1.5.8+1.21.1.jar">Scarica</a></td></tr>
 <tr><td>athena-fabric-1.21.1-4.0.6.jar</td><td>0,1 MB</td><td><a href="https://cdn.modrinth.com/data/b1ZV3DIJ/versions/JfyYsWKP/athena-fabric-1.21.1-4.0.6.jar" data-cartella="mods" data-sha1="92534d85cad33ab1fee598068443c685f4bb06e0" data-byte="88425" download="athena-fabric-1.21.1-4.0.6.jar">Scarica</a></td></tr>
+<tr><td>ATM x MSD [v5.0].jar</td><td>7,7 MB</td><td><a href="https://cdn.modrinth.com/data/odZZdRCE/versions/qCn31XSy/ATM%20x%20MSD%20%5Bv5.0%5D.jar" data-cartella="mods" data-sha1="2754d532220f03fddafa07fef6888a938b0ead65" data-byte="7745957" download="ATM x MSD [v5.0].jar">Scarica</a></td></tr>
 <tr><td>badgebox-fabric-1.3.0.jar</td><td>0,1 MB</td><td><a href="https://cdn.modrinth.com/data/8J7TR166/versions/1iJ9oDN4/badgebox-fabric-1.3.0.jar" data-cartella="mods" data-sha1="627a4b2a43082a90e38438f6611affdec78ff4c5" data-byte="74534" download="badgebox-fabric-1.3.0.jar">Scarica</a></td></tr>
 <tr><td>balm-fabric-1.21.1-21.0.68.jar</td><td>0,8 MB</td><td><a href="https://cdn.modrinth.com/data/MBAkmtvl/versions/miz9Tmdt/balm-fabric-1.21.1-21.0.68.jar" data-cartella="mods" data-sha1="a30164cf0428448970a5c8e816a9a078e49fddd9" data-byte="808195" download="balm-fabric-1.21.1-21.0.68.jar">Scarica</a></td></tr>
 <tr><td>capturexp-fabric-1.8.4-1.3.0.jar</td><td>0,0 MB</td><td><a href="https://cdn.modrinth.com/data/LBl4Qguc/versions/Sc6S9mBv/capturexp-fabric-1.8.4-1.3.0.jar" data-cartella="mods" data-sha1="43807c04a258f2ffebe1e155c47b17af4155d691" data-byte="23382" download="capturexp-fabric-1.8.4-1.3.0.jar">Scarica</a></td></tr>
@@ -275,6 +312,8 @@ Non toccare il resto. Se la casella è vuota, scrivi solo quello.</li>
 <tr><td>CobbleFurnies-Fabric-1.21.1-1.2.1.jar</td><td>2,5 MB</td><td><a href="https://cdn.modrinth.com/data/AXY1OO9m/versions/yKsrxgkQ/CobbleFurnies-Fabric-1.21.1-1.2.1.jar" data-cartella="mods" data-sha1="b3d6470464f66b791dc0f750609b862166c8ea50" data-byte="2519324" download="CobbleFurnies-Fabric-1.21.1-1.2.1.jar">Scarica</a></td></tr>
 <tr><td>cobblemon-battle-extras-fabric-1.13.47.jar</td><td>1,5 MB</td><td><a href="https://cdn.modrinth.com/data/2iY8VFqL/versions/ZMERSNGG/cobblemon-battle-extras-fabric-1.13.47.jar" data-cartella="mods" data-sha1="00fc76292c333eef66abf0ab5cb3591d69c52bd3" data-byte="1520770" download="cobblemon-battle-extras-fabric-1.13.47.jar">Scarica</a></td></tr>
 <tr><td>Cobblemon-fabric-1.8.4+1.21.1.jar</td><td>140,0 MB</td><td><a href="https://cdn.modrinth.com/data/MdwFAVRL/versions/PdOzYHKU/Cobblemon-fabric-1.8.4%2B1.21.1.jar" data-cartella="mods" data-sha1="587973321ae6d0762b38a2e19632f5cfdce7c2df" data-byte="139966403" download="Cobblemon-fabric-1.8.4+1.21.1.jar">Scarica</a></td></tr>
+<tr><td>cobblemon-hyperspace-wormholes-2.4.0+hotfix.jar</td><td>53,6 MB</td><td><a href="https://cdn.modrinth.com/data/UdooOtFt/versions/PiR1AiaH/cobblemon-hyperspace-wormholes-2.4.0%2Bhotfix.jar" data-cartella="mods" data-sha1="31525d7e538e242bb64655718ce509b5ae8a277c" data-byte="53622954" download="cobblemon-hyperspace-wormholes-2.4.0+hotfix.jar">Scarica</a></td></tr>
+<tr><td>cobblemon-raid-den-plus-fabric-0.2.0+hotfix.jar</td><td>16,4 MB</td><td><a href="https://github.com/Pikaahhh/cobblemon-raid-den-plus/releases/download/v0.2.0%2Bhotfix/cobblemon-raid-den-plus-fabric-0.2.0%2Bhotfix.jar">Scarica a mano</a></td></tr>
 <tr><td>cobblemon_battle_tower-fabric-1.11.24.jar</td><td>52,1 MB</td><td><a href="https://cdn.modrinth.com/data/v19DG9nW/versions/v7Oyk8Ag/cobblemon_battle_tower-fabric-1.11.24.jar" data-cartella="mods" data-sha1="36904decbe5b5e634cd81101aa0a6e10a4c4c234" data-byte="52073009" download="cobblemon_battle_tower-fabric-1.11.24.jar">Scarica</a></td></tr>
 <tr><td>cobblemonraiddens-fabric-0.14.10+1.21.1.jar</td><td>3,1 MB</td><td><a href="https://cdn.modrinth.com/data/GebWh45l/versions/kuEb2i3g/cobblemonraiddens-fabric-0.14.10%2B1.21.1.jar" data-cartella="mods" data-sha1="7898b3b2f401fa5b1440df1ef1013a7a8ab71b6a" data-byte="3135677" download="cobblemonraiddens-fabric-0.14.10+1.21.1.jar">Scarica</a></td></tr>
 <tr><td>CobblemonRepel-1.8-1.4.jar</td><td>0,7 MB</td><td><a href="https://cdn.modrinth.com/data/u8TYP2M6/versions/ctV59pOE/CobblemonRepel-1.8-1.4.jar" data-cartella="mods" data-sha1="99554456ee36b2ae3d4c4b96a36e5eb41fab7b54" data-byte="703183" download="CobblemonRepel-1.8-1.4.jar">Scarica</a></td></tr>
@@ -306,10 +345,9 @@ Non toccare il resto. Se la casella è vuota, scrivi solo quello.</li>
 <tr><td>xaerominimap-fabric-1.21.1-26.6.0.jar</td><td>2,2 MB</td><td><a href="https://cdn.modrinth.com/data/1bokaNcj/versions/W4dcLcUs/xaerominimap-fabric-1.21.1-26.6.0.jar" data-cartella="mods" data-sha1="5fbb03dd3f22c0c3d5466d1366222d7d277a8df3" data-byte="2234556" download="xaerominimap-fabric-1.21.1-26.6.0.jar">Scarica</a></td></tr>
 <tr><td>xaeroworldmap-fabric-1.21.1-1.47.0.jar</td><td>1,5 MB</td><td><a href="https://cdn.modrinth.com/data/NcUtCpym/versions/XIR7GzC3/xaeroworldmap-fabric-1.21.1-1.47.0.jar" data-cartella="mods" data-sha1="db7ad23fe512dbc13a8286844fd9277c08a7ef5a" data-byte="1456162" download="xaeroworldmap-fabric-1.21.1-1.47.0.jar">Scarica</a></td></tr>
 </tbody></table></div></details>
-<details><summary>Pacchetti di risorse (9 file)</summary><div class="tab"><table><thead><tr><th>File</th><th>Peso</th><th>Link</th></tr></thead><tbody>
+<details><summary>Pacchetti di risorse (8 file)</summary><div class="tab"><table><thead><tr><th>File</th><th>Peso</th><th>Link</th></tr></thead><tbody>
 <tr><td>201Trainers 1.7.zip</td><td>0,2 MB</td><td><a href="https://cdn.modrinth.com/data/OSuPu1jI/versions/CAEqPIbI/201Trainers%201.7.zip" data-cartella="resourcepacks" data-sha1="6c342f6fc7db5d7985ed916d6a65a7ebc0f3be94" data-byte="234799" download="201Trainers 1.7.zip">Scarica</a></td></tr>
 <tr><td>animated-items 1.21.x-26.4 - v1.7.1.zip</td><td>1,6 MB</td><td><a href="https://cdn.modrinth.com/data/uBBepXuH/versions/dTBLoIsL/animated-items%201.21.x-26.4%20-%20v1.7.1.zip" data-cartella="resourcepacks" data-sha1="1ff2c1a87aac66a7f97af4ca0020f3bfa1531af4" data-byte="1559182" download="animated-items 1.21.x-26.4 - v1.7.1.zip">Scarica</a></td></tr>
-<tr><td>ATM x MSD [v5.0].zip</td><td>7,7 MB</td><td><a href="https://cdn.modrinth.com/data/odZZdRCE/versions/wv45Td2y/ATM%20x%20MSD%20%5Bv5.0%5D.zip" data-cartella="resourcepacks" data-sha1="a7d2d4a3a40d8c183eed53cc5bb4f279a9a85385" data-byte="7744796" download="ATM x MSD [v5.0].zip">Scarica</a></td></tr>
 <tr><td>Cobblemon Classic Grass Pack v2.1 MC1.21.1.zip</td><td>0,0 MB</td><td><a href="https://cdn.modrinth.com/data/vtFYGarZ/versions/k7BV0a5T/Cobblemon%20Classic%20Grass%20Pack%20v2.1%20MC1.21.1.zip" data-cartella="resourcepacks" data-sha1="d4877aea86f2428b8399ae14ef00b8deb11e26de" data-byte="7418" download="Cobblemon Classic Grass Pack v2.1 MC1.21.1.zip">Scarica</a></td></tr>
 <tr><td>Cobblemon Interface Modded v1.9.4.zip</td><td>1,1 MB</td><td><a href="https://cdn.modrinth.com/data/5DF3hBIs/versions/pfFd0Jh4/Cobblemon%20Interface%20Modded%20v1.9.4.zip" data-cartella="resourcepacks" data-sha1="0599cd556bafd67537690ebe037bc7e4a88c2542" data-byte="1053517" download="Cobblemon Interface Modded v1.9.4.zip">Scarica</a></td></tr>
 <tr><td>Cobblemon Interface v1.6.0.zip</td><td>14,1 MB</td><td><a href="https://cdn.modrinth.com/data/gfiYlQU0/versions/8SjyMuZO/Cobblemon%20Interface%20v1.6.0.zip" data-cartella="resourcepacks" data-sha1="f91aa128e036b579fc687e55f9b9a240e3fbf65a" data-byte="14108266" download="Cobblemon Interface v1.6.0.zip">Scarica</a></td></tr>
@@ -351,10 +389,10 @@ cerca.addEventListener("input", () => {
   }
   document.getElementById("vuoto").hidden = ok.size > 0;
 });
-// Scarica i file elencati in #file dai siti ufficiali e li riunisce in un solo zip, senza compressione.
+// Scarica i file con sha1 elencati in #file (gli altri si prendono a mano: il loro sito blocca fetch) e li riunisce in un solo zip, senza compressione.
 const CRC = Uint32Array.from({ length: 256 }, (_, n) => { for (let k = 0; k < 8; k++) n = n & 1 ? 0xEDB88320 ^ (n >>> 1) : n >>> 1; return n; });
 const crc32 = b => { let c = -1; for (let i = 0; i < b.length; i++) c = CRC[(c ^ b[i]) & 255] ^ (c >>> 8); return ~c >>> 0; };
-// ponytail: niente zip64 e tutto in memoria (circa 300 MB); oltre i 4 GB serve altro
+// ponytail: niente zip64 e tutto in memoria (circa 450 MB); oltre i 4 GB serve altro
 function zip(file) {
   const parti = [], indice = []; let pos = 0, lungo = 0;
   for (const { nome, dati } of file) {
@@ -404,7 +442,7 @@ tutto.addEventListener("click", async () => {
     const z = await tuttoInUno(n => { if (!vivo) return; fatti += n; barra.value = fatti / totale; tutto.textContent = `${mb(fatti)} di ${mb(totale)} MB`; });
     const a = document.createElement("a"); a.href = URL.createObjectURL(z); a.download = "cobblemon-server.zip"; a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 6e5);
-    stato.textContent = "Fatto! Trovi cobblemon-server.zip nella cartella Download.";
+    stato.textContent = "Fatto! Trovi cobblemon-server.zip nella cartella Download. Manca ancora un file: scarica a mano Raid Den Plus, qui sotto.";
   } catch (e) {
     vivo = false;
     stato.innerHTML = 'Il download si è interrotto. Controlla la connessione e premi di nuovo il pulsante. Se succede ancora, chiedi su <a href="https://discord.gg/3aMVFbN3Ga">Discord</a>.';
