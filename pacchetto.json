@@ -172,6 +172,13 @@
   },
   {
    "cartella": "mods",
+   "nome": "cutscene-api-mc1.21.1-fabric-1.6.6.jar",
+   "sha1": "df8c60b5184b910b33dc1e4236ba14de06551a37",
+   "byte": 280910,
+   "url": "https://cdn.modrinth.com/data/R54NT4it/versions/q59P2WFk/cutscene-api-mc1.21.1-fabric-1.6.6.jar"
+  },
+  {
+   "cartella": "mods",
    "nome": "fabric-api-0.116.19+1.21.1.jar",
    "sha1": "4f99f687dd94ef664b6c43f7ad038f1cf861e8cf",
    "byte": 2453994,
@@ -284,10 +291,24 @@
   },
   {
    "cartella": "mods",
+   "nome": "sceneblocks-fabric-0.2.5.jar",
+   "sha1": "c5608ce7e78fffe6500bc43b2514f5e991ab7ec2",
+   "byte": 381369,
+   "url": "https://cdn.modrinth.com/data/xjdeFxEb/versions/GhJzuYxJ/sceneblocks-fabric-0.2.5.jar"
+  },
+  {
+   "cartella": "mods",
    "nome": "SimpleTMs-fabric-2.3.3.jar",
    "sha1": "3433763bf6e20639213fd31a45da187968e61ffe",
    "byte": 821382,
    "url": "https://cdn.modrinth.com/data/yFqR0DNc/versions/uWiIETYV/SimpleTMs-fabric-2.3.3.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "tbcs-fabric-1.21.1-0.15.0-beta.jar",
+   "sha1": "8f1c7e2f1b9e7c9d58c9bae7da6857702fc713d5",
+   "byte": 80800,
+   "url": "https://cdn.modrinth.com/data/NApIzVVy/versions/38O58pij/tbcs-fabric-1.21.1-0.15.0-beta.jar"
   },
   {
    "cartella": "mods",
