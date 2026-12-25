@@ -1,0 +1,391 @@
+{
+ "minecraft": "1.21.1",
+ "loader": "0.20.1",
+ "file": [
+  {
+   "cartella": "mods",
+   "nome": "accessories-fabric-1.1.0-beta.54+1.21.1.jar",
+   "sha1": "e1165f3d5b31d4296f932ec1bc428f2a832c5def",
+   "byte": 1103673,
+   "url": "https://cdn.modrinth.com/data/jtmvUHXj/versions/YZ9RWTNl/accessories-fabric-1.1.0-beta.54%2B1.21.1.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "architectury-13.0.12-fabric.jar",
+   "sha1": "40207f77dcce4b19e64d2ad8ec53ecdf53147278",
+   "byte": 600949,
+   "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/WklfM1A0/architectury-13.0.12-fabric.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "asymmetricbattles-fabric-1.5.8+1.21.1.jar",
+   "sha1": "76f1bcd76d19a17e38c7e4c799337a9814e5b1d3",
+   "byte": 1416128,
+   "url": "https://cdn.modrinth.com/data/sI88vVWl/versions/Nv17Awzr/asymmetricbattles-fabric-1.5.8%2B1.21.1.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "athena-fabric-1.21.1-4.0.6.jar",
+   "sha1": "92534d85cad33ab1fee598068443c685f4bb06e0",
+   "byte": 88425,
+   "url": "https://cdn.modrinth.com/data/b1ZV3DIJ/versions/JfyYsWKP/athena-fabric-1.21.1-4.0.6.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "ATM x MSD [v5.0].jar",
+   "sha1": "2754d532220f03fddafa07fef6888a938b0ead65",
+   "byte": 7745957,
+   "url": "https://cdn.modrinth.com/data/odZZdRCE/versions/qCn31XSy/ATM%20x%20MSD%20%5Bv5.0%5D.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "badgebox-fabric-1.3.0.jar",
+   "sha1": "627a4b2a43082a90e38438f6611affdec78ff4c5",
+   "byte": 74534,
+   "url": "https://cdn.modrinth.com/data/8J7TR166/versions/1iJ9oDN4/badgebox-fabric-1.3.0.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "balm-fabric-1.21.1-21.0.68.jar",
+   "sha1": "a30164cf0428448970a5c8e816a9a078e49fddd9",
+   "byte": 808195,
+   "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/miz9Tmdt/balm-fabric-1.21.1-21.0.68.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "capturexp-fabric-1.8.4-1.3.0.jar",
+   "sha1": "43807c04a258f2ffebe1e155c47b17af4155d691",
+   "byte": 23382,
+   "url": "https://cdn.modrinth.com/data/LBl4Qguc/versions/Sc6S9mBv/capturexp-fabric-1.8.4-1.3.0.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "catchindicator-fabric-3.2.jar",
+   "sha1": "88cb93a47e0f7ddef506cb75f81a0d75970c2ab7",
+   "byte": 405347,
+   "url": "https://cdn.modrinth.com/data/tpTcu2PM/versions/IlRBH9Aj/catchindicator-fabric-3.2.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "chipped-fabric-1.21.1-4.0.2.jar",
+   "sha1": "add18f65d7b131e05313cd98069cb71adac3483c",
+   "byte": 15016830,
+   "url": "https://cdn.modrinth.com/data/BAscRYKm/versions/6h2mVZcb/chipped-fabric-1.21.1-4.0.2.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "cloth-config-15.0.166-fabric.jar",
+   "sha1": "7953cdac56f2849b7232c68e8bebb9168c8e312f",
+   "byte": 1157952,
+   "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/cJ3qekXn/cloth-config-15.0.166-fabric.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "CobbleDollars-fabric-2.0.0+Beta-6.1+1.21.1.jar",
+   "sha1": "a3f33a9d51be927c47fe72e12de6789e8bab98f2",
+   "byte": 500815,
+   "url": "https://cdn.modrinth.com/data/s7N7AsqL/versions/NQdxKsW7/CobbleDollars-fabric-2.0.0%2BBeta-6.1%2B1.21.1.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "CobbleFurnies-Fabric-1.21.1-1.2.1.jar",
+   "sha1": "b3d6470464f66b791dc0f750609b862166c8ea50",
+   "byte": 2519324,
+   "url": "https://cdn.modrinth.com/data/AXY1OO9m/versions/yKsrxgkQ/CobbleFurnies-Fabric-1.21.1-1.2.1.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "cobblemon-battle-extras-fabric-1.13.47.jar",
+   "sha1": "00fc76292c333eef66abf0ab5cb3591d69c52bd3",
+   "byte": 1520770,
+   "url": "https://cdn.modrinth.com/data/2iY8VFqL/versions/ZMERSNGG/cobblemon-battle-extras-fabric-1.13.47.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "Cobblemon-fabric-1.8.4+1.21.1.jar",
+   "sha1": "587973321ae6d0762b38a2e19632f5cfdce7c2df",
+   "byte": 139966403,
+   "url": "https://cdn.modrinth.com/data/MdwFAVRL/versions/PdOzYHKU/Cobblemon-fabric-1.8.4%2B1.21.1.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "cobblemon-hyperspace-wormholes-2.4.0+hotfix.jar",
+   "sha1": "31525d7e538e242bb64655718ce509b5ae8a277c",
+   "byte": 53622954,
+   "url": "https://cdn.modrinth.com/data/UdooOtFt/versions/PiR1AiaH/cobblemon-hyperspace-wormholes-2.4.0%2Bhotfix.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "cobblemon-raid-den-plus-fabric-0.2.0+hotfix.jar",
+   "sha1": "869d0e8973f9ab4bf8604583ad24396503e46fe4",
+   "byte": 16448132,
+   "url": "https://github.com/Pikaahhh/cobblemon-raid-den-plus/releases/download/v0.2.0%2Bhotfix/cobblemon-raid-den-plus-fabric-0.2.0%2Bhotfix.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "cobblemon_battle_tower-fabric-1.11.24.jar",
+   "sha1": "36904decbe5b5e634cd81101aa0a6e10a4c4c234",
+   "byte": 52073009,
+   "url": "https://cdn.modrinth.com/data/v19DG9nW/versions/v7Oyk8Ag/cobblemon_battle_tower-fabric-1.11.24.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "cobblemonraiddens-fabric-0.14.10+1.21.1.jar",
+   "sha1": "7898b3b2f401fa5b1440df1ef1013a7a8ab71b6a",
+   "byte": 3135677,
+   "url": "https://cdn.modrinth.com/data/GebWh45l/versions/kuEb2i3g/cobblemonraiddens-fabric-0.14.10%2B1.21.1.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "CobblemonRepel-1.8-1.4.jar",
+   "sha1": "99554456ee36b2ae3d4c4b96a36e5eb41fab7b54",
+   "byte": 703183,
+   "url": "https://cdn.modrinth.com/data/u8TYP2M6/versions/ctV59pOE/CobblemonRepel-1.8-1.4.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "cobblemonresearchtasks-2.0.jar",
+   "sha1": "a9768e7b8b25325f75b65c919b66bc8d7911d743",
+   "byte": 1345922,
+   "url": "https://cdn.modrinth.com/data/zoP5qy7S/versions/BMbNXB3F/cobblemonresearchtasks-2.0.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "cobblenav-fabric-2.5.0.jar",
+   "sha1": "afe5b99d134762114d40995360f4e0e7740dddaf",
+   "byte": 1279819,
+   "url": "https://cdn.modrinth.com/data/bI8Nt3uA/versions/ekJLXcGB/cobblenav-fabric-2.5.0.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "Cobbreeding-fabric-2.4.1.jar",
+   "sha1": "4de6e86541ab2d94b1327ce68a26771e8f33f030",
+   "byte": 477771,
+   "url": "https://cdn.modrinth.com/data/ItmVb4zY/versions/QEX1BKMf/Cobbreeding-fabric-2.4.1.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "copperagebackport-fabric-1.21.1-0.1.4.jar",
+   "sha1": "17777733974b4c3681b377aeb4a743d9d706b7ed",
+   "byte": 2509648,
+   "url": "https://cdn.modrinth.com/data/a1llHwl4/versions/FL44OinM/copperagebackport-fabric-1.21.1-0.1.4.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "fabric-api-0.116.19+1.21.1.jar",
+   "sha1": "4f99f687dd94ef664b6c43f7ad038f1cf861e8cf",
+   "byte": 2453994,
+   "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+   "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b",
+   "byte": 8344584,
+   "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "fightorflight-fabric-0.12.0.jar",
+   "sha1": "a7c43605f9a9b2303b836224d17017035c842b3a",
+   "byte": 1625099,
+   "url": "https://cdn.modrinth.com/data/cTdIg5HZ/versions/US2tkBJw/fightorflight-fabric-0.12.0.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
+   "sha1": "18bf1f21cd2db6dcd4e42db85eae54e2a49a48ee",
+   "byte": 633065,
+   "url": "https://cdn.modrinth.com/data/ohNO6lps/versions/N5qzq0XV/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "geckolib-fabric-1.21.1-4.9.6.jar",
+   "sha1": "8cad3c9fb8a9005fc9ce8f7f115f4186fac01c7a",
+   "byte": 669054,
+   "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "isslime-1.1.0.jar",
+   "sha1": "8aa853fddc02c7a9566494dd2eda5510ec036d14",
+   "byte": 25784,
+   "url": "https://cdn.modrinth.com/data/mXNWQQP1/versions/AmS6A5lt/isslime-1.1.0.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "lambdynamiclights-4.8.12+1.21.1.jar",
+   "sha1": "cd1eb6e8f291c73a8ab8c694634348a99b6678f3",
+   "byte": 2023379,
+   "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/bOIG2u1l/lambdynamiclights-4.8.12%2B1.21.1.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "legendarymonuments-fabric-1.21.1-8.2-Keep-Fighting.jar",
+   "sha1": "e3bd0302cd39161c4f963025142eefaba94d0565",
+   "byte": 16931202,
+   "url": "https://cdn.modrinth.com/data/m6RyHSbV/versions/dcZ53MPy/legendarymonuments-fabric-1.21.1-8.2-Keep-Fighting.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "lithostitched-1.8.1-fabric-21.1.jar",
+   "sha1": "f295e89ad7f18a2ba20da2deb33efabfbe63ed43",
+   "byte": 1015426,
+   "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/GZFp8lnS/lithostitched-1.8.1-fabric-21.1.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "mega_showdown-fabric-1.4+1.8.4+1.21.1-release.jar",
+   "sha1": "2ee181051c1a7ac5bbb8d9ffabdf283631669d01",
+   "byte": 20276173,
+   "url": "https://cdn.modrinth.com/data/SszvX85I/versions/ZyP6pGGc/mega_showdown-fabric-1.4%2B1.8.4%2B1.21.1-release.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "os-cobblemon-library-fabric-1.7.1.jar",
+   "sha1": "0d6b8914ed02ef669636bbb41d35bc51be52d1de",
+   "byte": 128396,
+   "url": "https://cdn.modrinth.com/data/8hdkMUPs/versions/sXVuSpGi/os-cobblemon-library-fabric-1.7.1.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "owo-lib-0.12.15.4+1.21.jar",
+   "sha1": "45725e6d33b624e565a7a6e5d3627af40814288d",
+   "byte": 1183559,
+   "url": "https://cdn.modrinth.com/data/ccKDOlHs/versions/JB1fLQnc/owo-lib-0.12.15.4%2B1.21.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "Radical Gyms  Structures - RGS.jar",
+   "sha1": "caa70eef86f84b1c9658d8c438a8b724e8d16a45",
+   "byte": 620109,
+   "url": "https://cdn.modrinth.com/data/3sLJoaQH/versions/m0wKdhx4/Radical%20Gyms%20%20Structures%20-%20RGS.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "rctapi-fabric-1.21.1-0.16.2-beta.jar",
+   "sha1": "3514532fea28e2e1160894428302eb1000af8459",
+   "byte": 267864,
+   "url": "https://cdn.modrinth.com/data/CBfM2yw7/versions/DoQNDXAU/rctapi-fabric-1.21.1-0.16.2-beta.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "rctmod-fabric-1.21.1-0.19.2-beta.jar",
+   "sha1": "dba27885e477a583dffe1a46c83b4df6af96fc4c",
+   "byte": 6807725,
+   "url": "https://cdn.modrinth.com/data/lRwTUnD7/versions/rgfBfnW9/rctmod-fabric-1.21.1-0.19.2-beta.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "resourcefullib-fabric-1.21-3.0.12.jar",
+   "sha1": "cb67e1302b5116953f45556cc61dbcf40d986ecd",
+   "byte": 485586,
+   "url": "https://cdn.modrinth.com/data/G1hIVOrD/versions/Hf91FuVF/resourcefullib-fabric-1.21-3.0.12.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "SimpleTMs-fabric-2.3.3.jar",
+   "sha1": "3433763bf6e20639213fd31a45da187968e61ffe",
+   "byte": 821382,
+   "url": "https://cdn.modrinth.com/data/yFqR0DNc/versions/uWiIETYV/SimpleTMs-fabric-2.3.3.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "Terralith_1.21.x_v2.6.2.jar",
+   "sha1": "c200e0c01f48aecd7f34c4be337d8ff65b60c2dc",
+   "byte": 2813817,
+   "url": "https://cdn.modrinth.com/data/8oi3bsk5/versions/eWDLFabb/Terralith_1.21.x_v2.6.2.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "timcore-fabric-1.8.4-1.38.1.jar",
+   "sha1": "316873808f0e04a6fb8373fe12d902a967f977aa",
+   "byte": 345303,
+   "url": "https://cdn.modrinth.com/data/lVP9aUaY/versions/S7h2evzC/timcore-fabric-1.8.4-1.38.1.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "waystones-fabric-1.21.1-21.1.48.jar",
+   "sha1": "4ea6689788d6db2a543fe69a3d68781af2af4e8c",
+   "byte": 1284831,
+   "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/uapItfsF/waystones-fabric-1.21.1-21.1.48.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "wild_battle_api-fabric-1.1.2.jar",
+   "sha1": "ca156e0cc210162f30b3a4a0d5179984a5ceb242",
+   "byte": 253029,
+   "url": "https://cdn.modrinth.com/data/v7VZE8kh/versions/GoEGm1Ea/wild_battle_api-fabric-1.1.2.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "xaerominimap-fabric-1.21.1-26.6.0.jar",
+   "sha1": "5fbb03dd3f22c0c3d5466d1366222d7d277a8df3",
+   "byte": 2234556,
+   "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/W4dcLcUs/xaerominimap-fabric-1.21.1-26.6.0.jar"
+  },
+  {
+   "cartella": "mods",
+   "nome": "xaeroworldmap-fabric-1.21.1-1.47.0.jar",
+   "sha1": "db7ad23fe512dbc13a8286844fd9277c08a7ef5a",
+   "byte": 1456162,
+   "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/XIR7GzC3/xaeroworldmap-fabric-1.21.1-1.47.0.jar"
+  },
+  {
+   "cartella": "resourcepacks",
+   "nome": "201Trainers 1.7.zip",
+   "sha1": "6c342f6fc7db5d7985ed916d6a65a7ebc0f3be94",
+   "byte": 234799,
+   "url": "https://cdn.modrinth.com/data/OSuPu1jI/versions/CAEqPIbI/201Trainers%201.7.zip"
+  },
+  {
+   "cartella": "resourcepacks",
+   "nome": "animated-items 1.21.x-26.4 - v1.7.1.zip",
+   "sha1": "1ff2c1a87aac66a7f97af4ca0020f3bfa1531af4",
+   "byte": 1559182,
+   "url": "https://cdn.modrinth.com/data/uBBepXuH/versions/dTBLoIsL/animated-items%201.21.x-26.4%20-%20v1.7.1.zip"
+  },
+  {
+   "cartella": "resourcepacks",
+   "nome": "Cobblemon Classic Grass Pack v2.1 MC1.21.1.zip",
+   "sha1": "d4877aea86f2428b8399ae14ef00b8deb11e26de",
+   "byte": 7418,
+   "url": "https://cdn.modrinth.com/data/vtFYGarZ/versions/k7BV0a5T/Cobblemon%20Classic%20Grass%20Pack%20v2.1%20MC1.21.1.zip"
+  },
+  {
+   "cartella": "resourcepacks",
+   "nome": "Cobblemon Interface Modded v1.9.4.zip",
+   "sha1": "0599cd556bafd67537690ebe037bc7e4a88c2542",
+   "byte": 1053517,
+   "url": "https://cdn.modrinth.com/data/5DF3hBIs/versions/pfFd0Jh4/Cobblemon%20Interface%20Modded%20v1.9.4.zip"
+  },
+  {
+   "cartella": "resourcepacks",
+   "nome": "Cobblemon Interface v1.6.0.zip",
+   "sha1": "f91aa128e036b579fc687e55f9b9a240e3fbf65a",
+   "byte": 14108266,
+   "url": "https://cdn.modrinth.com/data/gfiYlQU0/versions/8SjyMuZO/Cobblemon%20Interface%20v1.6.0.zip"
+  },
+  {
+   "cartella": "resourcepacks",
+   "nome": "E19 Cobblemon Minimap Icons.zip",
+   "sha1": "e2b125de52a354b6770d023ee822157cb40b25b0",
+   "byte": 48998223,
+   "url": "https://cdn.modrinth.com/data/Va3BanZa/versions/nBMLgN1L/E19%20Cobblemon%20Minimap%20Icons.zip"
+  },
+  {
+   "cartella": "resourcepacks",
+   "nome": "Faithful 32x - 1.21.1.zip",
+   "sha1": "cf90d965473549d3d642b835071c6472d60bcf7b",
+   "byte": 11030261,
+   "url": "https://cdn.modrinth.com/data/w0TnApzs/versions/ruZOIEZE/Faithful%2032x%20-%201.21.1.zip"
+  },
+  {
+   "cartella": "resourcepacks",
+   "nome": "RCT Trainers+ [1.7] v2.2.zip",
+   "sha1": "059b2585974230def7253a7384ce45a0b4568abd",
+   "byte": 4893539,
+   "url": "https://cdn.modrinth.com/data/ARGDWSQq/versions/C8AKk01H/RCT%20Trainers%2B%20%5B1.7%5D%20v2.2.zip"
+  }
+ ]
+}
