@@ -18,6 +18,7 @@ button { font: inherit; font-weight: 600; padding: .7rem 1.2rem; border: 0; bord
 button:disabled { opacity: .75; cursor: progress; }
 progress { width: 100%; max-width: 24rem; accent-color: var(--ac); }
 code { white-space: nowrap; }
+#riga-mac { display: block; white-space: normal; padding: .6rem; user-select: all; }
 code, kbd { font: .92em ui-monospace, Consolas, monospace; background: var(--box); border: 1px solid var(--ln); border-radius: 4px; padding: .1em .35em; overflow-wrap: anywhere; }
 img { max-width: 100%; height: auto; display: block; border-radius: 6px; margin: .75rem 0; }
 .passi { padding-left: 1.4rem; }

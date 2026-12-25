@@ -11,7 +11,7 @@
 <body>
 <header>
 <h1>Cobblemon Server di Vitreous</h1>
-<p class="agg">Sito aggiornato il <!--ORA--><time datetime="2026-12-25T18:40">25 dicembre 2026 alle 18:40</time><!--/ORA-->. Il server usa Cobblemon 1.8.4 e Fabric 0.20.1.</p>
+<p class="agg">Sito aggiornato il <!--ORA--><time datetime="2026-12-26T00:28">26 dicembre 2026 alle 00:28</time><!--/ORA-->. Il server usa Cobblemon 1.8.4 e Fabric 0.20.1.</p>
 <p>Minecraft con i Pokémon, fra amici. C'è anche una storia da giocare, facoltativa: <a href="#storia">MERIDIAN</a>. Se è la prima volta, parti dall'installazione qui sotto. Se hai già giocato, <a href="#aggiorna">controlla le mod</a>: ora sono 50, e senza le ultime tre non riuscirai a entrare. L'indirizzo del server non è scritto qui: chiedilo a chi ti ha invitato o su <a href="https://discord.gg/3aMVFbN3Ga">Discord</a>.</p>
 <nav aria-label="Sezioni"><a href="#installa">Installazione</a><a href="#aggiorna">Avevo già installato</a><a href="#faq">Domande frequenti</a><a href="#storia">Storia</a><a href="#negozio">Prezzi</a><a href="#file">Singoli file</a><a href="https://discord.gg/3aMVFbN3Ga">Discord</a></nav>
 </header>
@@ -28,8 +28,23 @@
 <li>Premi <strong>Installa</strong> e aspetta: scarica circa 460 MB la prima volta, solo i file cambiati le altre.</li>
 <li>Quando dice <strong>Tutto pronto!</strong> apri Minecraft, scegli <strong>Cobblemon Vitreous</strong> accanto al tasto <strong>Gioca</strong> e avvia. Se avevi già aggiunto il server lo ritrovi in <strong>Multigiocatore</strong>; se è la prima volta, ti resta solo da <a href="#entra">entrare nel server</a>.</li>
 </ol>
-<p><strong>Quale riga scegliere nel launcher:</strong> se hai usato il programma, sempre <strong>Cobblemon Vitreous</strong>, anche se vedi righe <strong>fabric-loader</strong>. Se hai fatto a mano, sempre <strong>fabric-loader</strong>.</p>
-<p>Hai un Mac, o preferisci fare a mano? Segui i passi qui sotto.</p></div>
+<p><strong>Quale riga scegliere nel launcher:</strong> se hai usato il programma (o il Terminale su Mac), sempre <strong>Cobblemon Vitreous</strong>, anche se vedi righe <strong>fabric-loader</strong>. Se hai fatto a mano, sempre <strong>fabric-loader</strong>.</p>
+<p>Preferisci fare a mano? Segui i <a href="#a-passi">passi più sotto</a>.</p></div>
+<div class="nota" id="automatico-mac"><h3>Mac: fallo fare al Terminale</h3>
+<p>Fa le stesse cose del programma per Windows, <strong>sia la prima volta sia per aggiornare</strong>. Non serve installare Java e non chiede la password. La mappa di Xaero, i mondi e i server salvati non vengono toccati.</p>
+<ol>
+<li>Se non hai mai usato Minecraft Java su questo Mac, installa il launcher ufficiale, aprilo ed entra col tuo account.</li>
+<li><strong>Chiudi Minecraft e il launcher</strong> con <kbd>Cmd</kbd>+<kbd>Q</kbd>: la X rossa non basta.</li>
+<li>Copia questa riga:
+<p><code id="riga-mac">/bin/bash -c "$(curl -fsSL https://vitreousspaghetti.github.io/sitoCobblevVtreous/installa-mac.sh)"</code></p>
+<p><button id="copia-mac" type="button">Copia la riga</button> <span id="copiata" role="status"></span></p></li>
+<li>Premi <kbd>Cmd</kbd>+<kbd>Spazio</kbd>, scrivi <strong>Terminale</strong> e premi <kbd>Invio</kbd>. Si apre una finestra dove si scrivono i comandi.</li>
+<li>Incolla con <kbd>Cmd</kbd>+<kbd>V</kbd> e premi <kbd>Invio</kbd>. Il Mac può avvisarti che incollare comandi è rischioso: è vero, quindi conferma solo se la riga l'hai copiata da questa pagina.</li>
+<li>Aspetta senza chiudere la finestra: scarica circa 460 MB la prima volta, solo i file cambiati le altre. Se si interrompe, incolla di nuovo la stessa riga: riparte da dove era arrivato.</li>
+<li>Quando dice <strong>TUTTO PRONTO!</strong> premi <kbd>Invio</kbd>: si apre Minecraft. Scegli <strong>Cobblemon Vitreous</strong> accanto al tasto <strong>Gioca</strong> e avvia. Se è la prima volta, ti resta solo da <a href="#entra">entrare nel server</a>.</li>
+</ol>
+<p>Se dice <strong>NON HO FINITO</strong>, sotto c'è scritto perché. Se non basta, manda una foto della finestra su <a href="https://discord.gg/3aMVFbN3Ga">Discord</a>.</p></div>
+<h3 id="a-passi">Oppure a mano, un passo alla volta</h3>
 <p>Si fa una volta sola: calcola da mezz'ora a un'ora, soprattutto di download. Segui i passi in ordine. Se stai leggendo dal telefono, apri questa pagina sul computer.</p>
 <div class="nota"><strong>Prima di iniziare ti servono:</strong>
 <ul>
@@ -94,7 +109,7 @@ Non toccare il resto. Se la casella è vuota, scrivi solo quello.</li>
 </li>
 <li id="cartella"><h3>Mettile nella cartella del gioco</h3>
 <ol>
-<li>Nel launcher, in <strong>Installazioni</strong>, passa sulla riga <strong>fabric-loader</strong> (<strong>Cobblemon Vitreous</strong> se hai usato il programma per Windows) e premi l'<strong>icona della cartella</strong> accanto a <strong>Gioca</strong>. Si apre la cartella del gioco.
+<li>Nel launcher, in <strong>Installazioni</strong>, passa sulla riga <strong>fabric-loader</strong> (<strong>Cobblemon Vitreous</strong> se hai usato il programma o il Terminale) e premi l'<strong>icona della cartella</strong> accanto a <strong>Gioca</strong>. Si apre la cartella del gioco.
 <img src="img/cartella.png" width="202" height="58" loading="lazy" alt="L'icona della cartella subito a destra del pulsante verde Gioca"></li>
 <li>Se c'è già una cartella <strong>mods</strong> con dei file, spostali sulla scrivania: deve essere vuota.</li>
 <li>In un'altra finestra apri <strong>Download → cobblemon-server → mods</strong>, seleziona tutto e copia. Torna alla finestra del gioco e incolla nella cartella <strong>mods</strong> del gioco. Se non c'è, creala con questo nome esatto.</li>
@@ -121,13 +136,13 @@ Non toccare il resto. Se la casella è vuota, scrivi solo quello.</li>
 <li>Seleziona il server e premi <strong>Entra nel server</strong>.</li>
 <li>La prima volta il gioco chiede "Which H&amp;W mode would you like to play?". Scegli <strong>Standard</strong> o <strong>Progression</strong> e premi <strong>Confirm</strong>. Pensaci bene: poi la può cambiare solo un operatore del server. La differenza è spiegata in <a href="#iperspazio">Che cos'è l'iperspazio</a>.</li>
 </ol>
-<p class="ok"><strong>Fatto!</strong> Le prossime volte basta il launcher: riga <strong>fabric-loader</strong> (<strong>Cobblemon Vitreous</strong> se hai usato il programma per Windows) → <strong>Gioca</strong> → Multigiocatore. Ora vedi <a href="#inizio">come si comincia a giocare</a>. Quando avrai una squadra intorno al livello 50 c'è <a href="#storia">la storia, MERIDIAN</a>.</p>
+<p class="ok"><strong>Fatto!</strong> Le prossime volte basta il launcher: riga <strong>fabric-loader</strong> (<strong>Cobblemon Vitreous</strong> se hai usato il programma o il Terminale) → <strong>Gioca</strong> → Multigiocatore. Ora vedi <a href="#inizio">come si comincia a giocare</a>. Quando avrai una squadra intorno al livello 50 c'è <a href="#storia">la storia, MERIDIAN</a>.</p>
 </li>
 </ol>
 <h2 id="aggiorna">Avevo già installato: come aggiorno</h2>
 <p>Ci sono tre mod nuove, <strong>SceneBlocks</strong>, <strong>Cutscene API</strong> e <strong>TBCS</strong>: <strong>senza, non si entra nel server</strong>. Pokémon, soldi e oggetti sono sul server e non si toccano.</p>
-<p><strong>Su Windows usa <a href="#automatico">il programma che fa tutto da solo</a></strong>, anche se la prima volta avevi fatto a mano. Aggiorna quello che serve; poi avvia il gioco dalla riga <strong>Cobblemon Vitreous</strong>.</p>
-<p><strong>Hai un Mac, o preferisci a mano?</strong> Apri la <a href="#cartella">cartella del gioco</a>, poi <strong>mods</strong>, e cerca il file <strong>Cobblemon-fabric-1.8.4+1.21.1.jar</strong>:</p>
+<p><strong>Su Windows usa <a href="#automatico">il programma che fa tutto da solo</a></strong>, anche se la prima volta avevi fatto a mano. Su Mac usa <a href="#automatico-mac">la riga da incollare nel Terminale</a>. Aggiorna quello che serve; poi avvia il gioco dalla riga <strong>Cobblemon Vitreous</strong>.</p>
+<p><strong>Preferisci a mano?</strong> Apri la <a href="#cartella">cartella del gioco</a>, poi <strong>mods</strong>, e cerca il file <strong>Cobblemon-fabric-1.8.4+1.21.1.jar</strong>:</p>
 <ul><li>c'è: segui <a href="#aggiorna-breve">l'aggiornamento breve</a>;</li><li>non c'è, o non sei sicuro: segui <a href="#aggiorna-tutto">l'aggiornamento completo</a>.</li></ul>
 <h3 id="aggiorna-breve">Aggiornamento breve: ho già Cobblemon 1.8.4</h3>
 <ol>
@@ -164,10 +179,10 @@ Non toccare il resto. Se la casella è vuota, scrivi solo quello.</li>
 <p><strong>Finito l'aggiornamento?</strong> Leggi <a href="#novita">le novità</a> e, se ti va, <a href="#storia">comincia la storia, MERIDIAN</a>.</p>
 <h3>Qualcosa non va?</h3>
 <details><summary>"Connessione rifiutata", "tempo scaduto" o il server risulta offline</summary><p>Controlla l'indirizzo: niente spazi e <code>:40000</code> alla fine, una volta sola. Se è giusto, il server è probabilmente spento: chiedi a chi ti ha invitato o su <a href="https://discord.gg/3aMVFbN3Ga">Discord</a>.</p></details>
-<details><summary>Il gioco dice che mancano mod o che sono incompatibili</summary><p>In <strong>mods</strong> devono esserci i 50 file <code>.jar</code> (52 con il controller), solo quelli e nessuno doppio. Se sono 47, o il messaggio nomina <strong>sceneblocks</strong>, <strong>cutscene_api</strong> o <strong>tbcs</strong>, ti mancano le tre mod nuove: segui <a href="#aggiorna-breve">l'aggiornamento breve</a>. Se sono 49, manca quasi certamente <a href="#a-mano">Raid Den Plus</a>, che si scarica a mano. In <strong>resourcepacks</strong> non deve esserci lo zip di <strong>ATM x MSD</strong>. La soluzione più semplice è svuotare la cartella e copiarli di nuovo. Controlla anche di aver premuto Gioca sulla riga giusta: <strong>Cobblemon Vitreous</strong> se hai usato il programma per Windows, <strong>fabric-loader</strong> se hai fatto a mano.</p></details>
-<details><summary>Il gioco parte ma non vedo le mod o i Pokémon</summary><p>Hai avviato la versione normale. Nel launcher scegli la riga <strong>Cobblemon Vitreous</strong> se hai usato il programma per Windows, <strong>fabric-loader</strong> se hai fatto a mano. Se è quella giusta, i <code>.jar</code> non sono direttamente dentro <strong>mods</strong>: forse sono finiti in una sottocartella.</p></details>
-<details><summary>Il gioco si chiude mentre attivo i pacchetti</summary><p>È finita la memoria: ricontrolla il passo 3 (sulla riga <strong>Cobblemon Vitreous</strong>, se hai usato il programma per Windows), almeno <code>-Xmx5G</code>. Poi riapri il gioco e attivali di nuovo dal menù principale, non mentre sei nel server.</p></details>
-<details><summary>Il gioco va a scatti o si chiude</summary><p>Ricontrolla il passo 3 (sulla riga <strong>Cobblemon Vitreous</strong>, se hai usato il programma per Windows). Chiudi browser e altri programmi pesanti mentre giochi.</p></details>
+<details><summary>Il gioco dice che mancano mod o che sono incompatibili</summary><p>In <strong>mods</strong> devono esserci i 50 file <code>.jar</code> (52 con il controller), solo quelli e nessuno doppio. Se sono 47, o il messaggio nomina <strong>sceneblocks</strong>, <strong>cutscene_api</strong> o <strong>tbcs</strong>, ti mancano le tre mod nuove: segui <a href="#aggiorna-breve">l'aggiornamento breve</a>. Se sono 49, manca quasi certamente <a href="#a-mano">Raid Den Plus</a>, che si scarica a mano. In <strong>resourcepacks</strong> non deve esserci lo zip di <strong>ATM x MSD</strong>. La soluzione più semplice è svuotare la cartella e copiarli di nuovo. Controlla anche di aver premuto Gioca sulla riga giusta: <strong>Cobblemon Vitreous</strong> se hai usato il programma o il Terminale, <strong>fabric-loader</strong> se hai fatto a mano.</p></details>
+<details><summary>Il gioco parte ma non vedo le mod o i Pokémon</summary><p>Hai avviato la versione normale. Nel launcher scegli la riga <strong>Cobblemon Vitreous</strong> se hai usato il programma o il Terminale, <strong>fabric-loader</strong> se hai fatto a mano. Se è quella giusta, i <code>.jar</code> non sono direttamente dentro <strong>mods</strong>: forse sono finiti in una sottocartella.</p></details>
+<details><summary>Il gioco si chiude mentre attivo i pacchetti</summary><p>È finita la memoria: ricontrolla il passo 3 (sulla riga <strong>Cobblemon Vitreous</strong>, se hai usato il programma o il Terminale), almeno <code>-Xmx5G</code>. Poi riapri il gioco e attivali di nuovo dal menù principale, non mentre sei nel server.</p></details>
+<details><summary>Il gioco va a scatti o si chiude</summary><p>Ricontrolla il passo 3 (sulla riga <strong>Cobblemon Vitreous</strong>, se hai usato il programma o il Terminale). Chiudi browser e altri programmi pesanti mentre giochi.</p></details>
 <details><summary>Fabric non si apre o chiede Java</summary><p>Installa <a href="https://www.java.com/it/download/manual.jsp">Java</a> e riprova.</p></details>
 <details id="controller"><summary>Gioco con il controller</summary><p>Aggiungi in <strong>mods</strong> questi 2 file: <a href="https://github.com/MrCrayfish/Controllable/releases/download/v1.21.1-0.25.3/controllable-fabric-1.21.1-0.25.3-release.jar">Controllable</a> e <a href="https://github.com/MrCrayfish/Framework/releases/download/v1.21.1-0.13.5/framework-fabric-1.21.1-0.13.5-signed.jar">Framework</a>. Le mod diventano 52.</p></details>
 <p>Ancora bloccato? Scrivi su <a href="https://discord.gg/3aMVFbN3Ga">Discord</a> a che passo sei e allega uno screenshot dell'errore.</p>
@@ -482,6 +497,11 @@ tutto.addEventListener("click", async () => {
   }
   removeEventListener("beforeunload", avviso); barra.hidden = true; tutto.disabled = false; tutto.textContent = `Scarica tutto (${mb(totale)} MB)`;
 });
+document.getElementById("copia-mac").onclick = async () => {
+  const riga = document.getElementById("riga-mac"), esito = document.getElementById("copiata");
+  try { await navigator.clipboard.writeText(riga.textContent); esito.textContent = "Copiata."; }
+  catch { getSelection().selectAllChildren(riga); esito.textContent = "Premi Cmd+C per copiarla."; }
+};
 </script>
 </body>
 </html>
