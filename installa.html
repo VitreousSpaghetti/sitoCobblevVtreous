@@ -17,11 +17,11 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icona.svg" type="image/svg+xml">
-<link rel="stylesheet" href="stile.css?v=meridian2">
+<link rel="stylesheet" href="stile.css?v=73c2abda">
 </head>
 <body>
 <a class="salta" href="#contenuto">Vai al contenuto</a>
-<header class="testata"><nav aria-label="Pagine"><a class="brand" href="index.html" aria-label="MERIDIAN — Inizio"><img src="img/logo-meridian-piccolo.webp" width="380" height="255" alt="MERIDIAN"></a><a href="index.html">Inizio</a><a href="installa.html" aria-current="page">Installa</a><a href="gioca.html">Che cosa si fa</a><a href="domande.html">Domande</a><a href="prezzi.html">Prezzi</a><a href="https://discord.gg/3aMVFbN3Ga">Discord</a></nav></header>
+<header class="testata"><nav aria-label="Pagine"><a class="brand" href="index.html" aria-label="MERIDIAN — Inizio"><img src="img/logo-meridian-piccolo.webp" width="380" height="255" alt="MERIDIAN"></a><a href="index.html">Inizio</a><a href="installa.html" aria-current="page">Installa</a><a href="gioca.html">Che cosa si fa</a><a href="domande.html">Domande</a><a href="prezzi.html">Prezzi</a><a href="novita.html">Novità</a><a href="https://discord.gg/3aMVFbN3Ga">Discord</a></nav></header>
 <div class="tenda"></div>
 <main id="contenuto">
 <div class="titolo" style="--scena:url(img/scena-rifugio.webp)"><h1>Installa o aggiorna</h1><p>Su Windows e su Mac c'è un modo che fa tutto da solo, e va bene sia la prima volta sia per aggiornare.</p></div>
@@ -102,7 +102,7 @@
 <li>Scarica Fabric e aprilo:
 <ul>
 <li><strong>Windows:</strong> <a href="https://maven.fabricmc.net/net/fabricmc/fabric-installer/1.0.1/fabric-installer-1.0.1.exe">scarica Fabric per Windows</a>. Se il browser chiede se tenere il file, conservalo. Se compare "PC protetto da Windows", premi <strong>Ulteriori informazioni → Esegui comunque</strong>.</li>
-<li><strong>Mac:</strong> installa prima <a href="https://www.java.com/it/download/manual.jsp">Java</a>: versione <strong>ARM64</strong> se in "Informazioni su questo Mac" leggi <strong>Chip Apple M1, M2…</strong>, versione <strong>x64</strong> se leggi <strong>Intel</strong>. Poi <a href="https://maven.fabricmc.net/net/fabricmc/fabric-installer/1.0.1/fabric-installer-1.0.1.jar">scarica Fabric per Mac</a>. Fai doppio clic sul file. Se il Mac lo blocca, subito dopo vai in <strong>Impostazioni di Sistema → Privacy e sicurezza</strong> e premi <strong>Apri comunque</strong>. C'è anche <a href="https://www.youtube.com/watch?v=aaGtGCnsD2g&amp;t=110s">un video, dal minuto 1:50</a>.</li>
+<li><strong>Mac:</strong> installa prima <a href="https://www.java.com/it/download/manual.jsp">Java</a>: versione <strong>ARM64</strong> se in "Informazioni su questo Mac" leggi <strong>Chip Apple M1, M2…</strong>, versione <strong>x64</strong> se leggi <strong>Intel</strong>. Poi <a href="https://maven.fabricmc.net/net/fabricmc/fabric-installer/1.0.1/fabric-installer-1.0.1.jar">scarica Fabric per Mac</a>. Fai doppio clic sul file. Se il Mac lo blocca, subito dopo vai in <strong>Impostazioni di Sistema → Privacy e sicurezza</strong> e premi <strong>Apri comunque</strong>. C'è anche <a href="https://www.youtube.com/watch?v=aaGtGCnsD2g&amp;t=110s">un video in inglese, dal minuto 1:50</a>.</li>
 </ul></li>
 <li>Scegli versione di Minecraft <strong>1.21.1</strong> e versione del loader <strong>0.20.1</strong> (se ne propone un'altra, cambiala dal menù). Lascia la spunta su <strong>Crea profilo</strong> e il resto com'è.</li>
 <li>Premi <strong>Installa</strong>, aspetta la conferma e chiudi.</li>
@@ -216,7 +216,7 @@ Non toccare il resto. Se la casella è vuota, scrivi solo quello.</li>
 <li><h4>Riattiva i pacchetti</h4>
 <p>Avvia il gioco e, <strong>prima di entrare nel server</strong>, attiva gli 8 pacchetti come al <a href="#passo-6">passo 6</a>. Il tasto della mappa è già a posto, ma <a href="#tasto-y">libera il tasto Y</a>. Poi entra come sempre e <a href="domande.html#iperspazio">scegli la modalità</a>.</p></li>
 </ol>
-<p><strong>Finito l'aggiornamento?</strong> Leggi <a href="domande.html#novita">le novità</a>.</p>
+<p><strong>Finito l'aggiornamento?</strong> Leggi <a href="novita.html">le novità</a>.</p>
 </section>
 <section class="sez" id="problemi">
 <h2>Qualcosa non va?</h2>
@@ -317,7 +317,7 @@ Non toccare il resto. Se la casella è vuota, scrivi solo quello.</li>
 </div>
 </main>
 <footer><p>Sito amatoriale, non affiliato a Mojang, Microsoft, Nintendo o The Pokémon Company.</p></footer>
-<script src="sito.js?v=daa7fff6"></script>
+<script src="sito.js?v=d84164ff"></script>
 <script>
 // Scarica i file con sha1 elencati in #file (gli altri si prendono a mano: il loro sito blocca fetch) e li riunisce in un solo zip, senza compressione.
 const CRC = Uint32Array.from({ length: 256 }, (_, n) => { for (let k = 0; k < 8; k++) n = n & 1 ? 0xEDB88320 ^ (n >>> 1) : n >>> 1; return n; });

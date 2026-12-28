@@ -58,3 +58,9 @@ if (sezioni.length) {
     else { const v = cerca.value; filtra(""); attiva ||= sezioni[0]; for (const s of sezioni) s.hidden = s !== attiva; segna(attiva); cerca.value = v; }
   });
 }
+
+// filmati brevi: partono da soli quando si vedono, come una gif; chi ha chiesto meno movimento li avvia a mano
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const occhio = new IntersectionObserver(v => v.forEach(({ target, isIntersecting }) => isIntersecting ? target.play().catch(() => {}) : target.pause()), { threshold: .5 });
+  document.querySelectorAll("video[data-gif]").forEach(v => occhio.observe(v));
+}

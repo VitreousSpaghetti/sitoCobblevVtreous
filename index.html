@@ -17,7 +17,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icona.svg" type="image/svg+xml">
-<link rel="stylesheet" href="stile.css?v=meridian2">
+<link rel="stylesheet" href="stile.css?v=73c2abda">
 <script>
 // i link di quando il sito era una pagina sola portano alla pagina giusta
 const DOVE = {
@@ -30,7 +30,7 @@ for (const p in DOVE) if (DOVE[p].split(" ").includes(location.hash.slice(1))) l
 </head>
 <body>
 <a class="salta" href="#contenuto">Vai al contenuto</a>
-<header class="testata"><nav aria-label="Pagine"><a class="brand" href="index.html" aria-label="MERIDIAN — Inizio"><img src="img/logo-meridian-piccolo.webp" width="380" height="255" alt="MERIDIAN"></a><a href="index.html" aria-current="page">Inizio</a><a href="installa.html">Installa</a><a href="gioca.html">Che cosa si fa</a><a href="domande.html">Domande</a><a href="prezzi.html">Prezzi</a><a href="https://discord.gg/3aMVFbN3Ga">Discord</a></nav></header>
+<header class="testata"><nav aria-label="Pagine"><a class="brand" href="index.html" aria-label="MERIDIAN — Inizio"><img src="img/logo-meridian-piccolo.webp" width="380" height="255" alt="MERIDIAN"></a><a href="index.html" aria-current="page">Inizio</a><a href="installa.html">Installa</a><a href="gioca.html">Che cosa si fa</a><a href="domande.html">Domande</a><a href="prezzi.html">Prezzi</a><a href="novita.html">Novità</a><a href="https://discord.gg/3aMVFbN3Ga">Discord</a></nav></header>
 <div class="tenda"></div>
 <main id="contenuto">
 <div class="copertina">
@@ -43,7 +43,7 @@ for (const p in DOVE) if (DOVE[p].split(" ").includes(location.hash.slice(1))) l
 <p>Minecraft con i Pokémon, fra amici. Si cattura, si lotta, si costruisce casa e si esplora un arcipelago pieno di misteri, da soli o in compagnia. Dieci capitoli di storia, quattro regni dimenticati e decine di incontri sparsi nel mondo.</p>
 <div class="badge-mer" aria-label="Contenuti principali"><span>10 Capitoli</span><span>4 Regni Dimenticati</span><span>48 Incontri</span><span>Spawn Hall</span></div>
 <div class="bottoni"><a class="bottone" href="installa.html">Installa il gioco</a><a class="bottone due" href="gioca.html">Guarda che cosa si fa</a></div>
-<p class="agg">Sito aggiornato il <!--ORA--><time datetime="2026-12-28T17:36">28 dicembre 2026 alle 17:36</time><!--/ORA-->. Il server usa Cobblemon 1.8.4 e Fabric 0.20.1.</p>
+<p class="agg">Sito aggiornato il <!--ORA--><time datetime="2026-12-28T20:30">28 dicembre 2026 alle 20:30</time><!--/ORA-->. Il server usa Cobblemon 1.8.4 e Fabric 0.20.1.</p>
 </div>
 </div>
 <div class="largo porte">
@@ -57,6 +57,11 @@ for (const p in DOVE) if (DOVE[p].split(" ").includes(location.hash.slice(1))) l
 <p>Livelli bloccati, raid, prezzi, waystone: scrivi una parola e trovi la domanda giusta.</p>
 <form action="domande.html" role="search"><input name="q" type="search" aria-label="Cerca fra le domande" placeholder="per esempio: mappa" required><button>Cerca</button></form></section>
 </div>
+<section class="largo" id="trailer">
+<h2>Il trailer</h2>
+<video class="trailer" src="video/trailer.mp4" poster="video/trailer.webp" width="1280" height="720" controls playsinline preload="none" aria-label="Trailer di MERIDIAN, 53 secondi, con musica"></video>
+<p>Meno di un minuto, tutto ripreso nel gioco. Altri posti sono nei <a href="gioca.html#filmati">filmati</a>.</p>
+</section>
 <section class="largo">
 <h2>Che cosa si fa qui</h2>
 <div class="grandi">
@@ -90,9 +95,9 @@ for (const p in DOVE) if (DOVE[p].split(" ").includes(location.hash.slice(1))) l
 <li><strong>È uscito tutto MERIDIAN</strong>: i 10 capitoli della storia, i 4 regni dimenticati (Tallowgate, Threadfall, Lowtide e Masquer's Hollow) e 48 incontri sparsi nel mondo, con progressi personali per ogni giocatore.</li>
 <li>Ha aperto la <a href="domande.html#spawn-hall">Sala d'Origine (Spawn Hall)</a> al punto di partenza: cura, PC, venditori fissi, quattro viaggi rapidi, ricetta del Distortion Splicer e respec totale.</li>
 <li>Nuova intelligenza artificiale nelle lotte (gestisce cambi, trappole e clima/terreni), livelli scalabili dal 50 al 100 e cattura una tantum dei guardiani.</li>
-<li>Nuovo logo ufficiale e scene originali dei quattro regni sul sito.</li>
+<li>Prime correzioni: la storia non rifiuta più le squadre forti e i capitoli 6, 7 e 8 non partono più in anticipo.</li>
 </ul>
-<p>Per queste novità non devi scaricare niente. <a href="domande.html#novita">Tutte le novità</a></p></section>
+<p>Per queste novità non devi scaricare niente. <a href="novita.html">Tutte le novità e le correzioni</a></p></section>
 <section><h2>Prima di entrare</h2>
 <p><strong>L'indirizzo del server</strong> non è scritto qui: chiedilo a chi ti ha invitato o su Discord.</p>
 <p><strong>Quando è acceso?</strong> Di solito sì, ma può essere spento a qualsiasi ora: alle 5 del mattino si spegne, se era acceso da almeno 12 ore, e va riacceso a mano. Se non riesci a entrare, chiedi su Discord.</p>
