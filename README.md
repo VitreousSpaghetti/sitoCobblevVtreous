@@ -1,4 +1,4 @@
-# Cobblemon Server di Vitreous: sito
+# MERIDIAN: sito
 
 Guida all'installazione, domande frequenti e prezzi del server. HTML, CSS e un po' di JavaScript, senza dipendenze.
 Cinque pagine; `sito.js` mostra una sezione alla volta e fa funzionare la ricerca. Carattere dei titoli: Jersey 10, licenza OFL in `font/`.
