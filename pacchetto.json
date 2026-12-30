@@ -95,6 +95,13 @@
   },
   {
    "cartella": "mods",
+   "nome": "cobblemarket-fabric-1.4.5-1.21.1.jar",
+   "sha1": "8353144be21554fc032e9c413960bd33e60ed7e2",
+   "byte": 9787085,
+   "url": "https://mediafilez.forgecdn.net/files/10684/741/cobblemarket-fabric-1.4.5-1.21.1.jar"
+  },
+  {
+   "cartella": "mods",
    "nome": "cobblemon-battle-extras-fabric-1.13.47.jar",
    "sha1": "00fc76292c333eef66abf0ab5cb3591d69c52bd3",
    "byte": 1520770,
@@ -365,6 +372,13 @@
    "sha1": "1ff2c1a87aac66a7f97af4ca0020f3bfa1531af4",
    "byte": 1559182,
    "url": "https://cdn.modrinth.com/data/uBBepXuH/versions/dTBLoIsL/animated-items%201.21.x-26.4%20-%20v1.7.1.zip"
+  },
+  {
+   "cartella": "resourcepacks",
+   "nome": "cobblemarket-pulito.zip",
+   "sha1": "e4bfb368089e6a70afc4b18ded910f577011e5fb",
+   "byte": 4384,
+   "url": "https://vitreousspaghetti.github.io/sitoCobblevVtreous/pack/cobblemarket-pulito.zip"
   },
   {
    "cartella": "resourcepacks",

@@ -19,7 +19,7 @@ var FA = {
     var d = JSON.parse(testo), v = /^\d+(\.\d+)+$/;
     if (!v.test(d.minecraft) || !v.test(d.loader)) throw new Error("versioni non valide");
     var righe = d.file.map(function (f) {
-      var sito = /^https:\/\/(cdn\.modrinth\.com|github\.com)\/[!-~]+$/.test(f.url);
+      var sito = /^https:\/\/(cdn\.modrinth\.com|github\.com|mediafilez\.forgecdn\.net|vitreousspaghetti\.github\.io)\/[!-~]+$/.test(f.url);
       var tipo = f.cartella === "mods" && /\.jar$/.test(f.nome) || f.cartella === "resourcepacks" && /\.zip$/.test(f.nome);
       if (!sito || !tipo || !/^[^.\/\\:*?"<>|\x00-\x1f][^\/\\:*?"<>|\x00-\x1f]*$/.test(f.nome) || !/^[0-9a-f]{40}$/.test(f.sha1) || !(f.byte > 0 && f.byte % 1 === 0)) throw new Error("file non valido: " + f.nome);
       return [f.cartella, f.nome, f.sha1, f.byte, f.url].join("\t");
