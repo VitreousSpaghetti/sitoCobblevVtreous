@@ -2,7 +2,7 @@
 # Installa o aggiorna il pacchetto Cobblemon di Vitreous nel launcher ufficiale di Minecraft (Mac).
 # Fa le stesse cose del programma per Windows. Usa solo quello che c'è già in macOS (bash 3.2, curl, osascript).
 # Scarica tutto e controlla gli sha1 PRIMA di toccare il gioco. Non cancella: sposta in backup-vitreous/<data>.
-# Non apre mai xaero/, saves/, config/, servers.dat. Non chiede la password e non installa altro.
+# Non apre mai xaero/, saves/, servers.dat né altri file in config/ (imposta solo balanceHudMode in config/cobblemarket-client.json). Non chiede la password e non installa altro.
 # Prova: VITREOUS_PROVA=<elenco.json> VITREOUS_CARTELLA=<cartella finta> bash installa-mac.sh
 
 # Tutto sta in funzioni, chiamate dall'ultima riga: un download interrotto a metà non esegue niente.
@@ -53,11 +53,27 @@ var FA = {
       r[i] = k + ":" + ascii(JSON.stringify(v));
     });
     // si cambia un tasto solo se è ancora quello di serie: le scelte del giocatore restano
-    [["key_gui.xaero_open_map", "key.keyboard.m", "key.keyboard.n"], ["key_gui.xaero_minimap_settings", "key.keyboard.y", "key.keyboard.unknown"]].forEach(function (t) {
+    [["key_gui.xaero_open_map", "key.keyboard.m", "key.keyboard.n"], ["key_gui.xaero_minimap_settings", "key.keyboard.y", "key.keyboard.unknown"],
+     ["key_key.cobblemarket.open_market", "key.keyboard.k", "key.keyboard.unknown"], ["key_key.cobblemarket.quick_showcase", "key.keyboard.x", "key.keyboard.unknown"]].forEach(function (t) {
       var i = trova(t[0]);
       if (i < 0) r.push(t[0] + ":" + t[2]); else if (r[i] === t[0] + ":" + t[1]) r[i] = t[0] + ":" + t[2];
     });
     return r.join("\n");
+  },
+  // imposta solo "balanceHudMode": 2 in config/cobblemarket-client.json; ritorna "SKIP" se già a posto o non valido
+  cobblemarket: function (testo) {
+    if (!testo) return '{\n  "balanceHudMode": 2\n}';
+    var d;
+    try { d = JSON.parse(testo); } catch (e) { return "SKIP"; }
+    if (!d || typeof d !== "object" || Array.isArray(d)) return "SKIP";
+    if (d.balanceHudMode === 2) return "SKIP";
+    var rx = /("balanceHudMode"\s*:\s*)-?\d+(?=\s*[,}\r\n])/;
+    if (rx.test(testo)) {
+      var cand = testo.replace(rx, function (_, p1) { return p1 + "2"; });
+      try { if (JSON.parse(cand).balanceHudMode === 2) return cand; } catch (e) { }
+    }
+    d.balanceHudMode = 2;
+    return ascii(JSON.stringify(d, null, 2));
   }
 };
 function run(a) {
@@ -142,11 +158,13 @@ principale() {
 
   # Il launcher scrive i suoi file quando si chiude: si leggono solo adesso. Se qualcosa non torna ci si ferma prima di toccare il gioco.
   aspetta_chiuso
-  local memoria=5 ram nuovi_profili nuove_opzioni opzioni=""
+  local memoria=5 ram nuovi_profili nuove_opzioni opzioni="" cm_vecchio="" cm_nuovo=""
   ram=$(sysctl -n hw.memsize) && [ "$ram" -ge 12000000000 ] && memoria=6
   nuovi_profili=$(js profilo "$(cat "$profili")" "$id" "$memoria") && [ -n "$nuovi_profili" ] || muori "Non riesco a leggere i profili del launcher. Apri il launcher, chiudilo e riprova."
   [ -f "$gioco/options.txt" ] && opzioni=$(cat "$gioco/options.txt")
   nuove_opzioni=$(js opzioni "$opzioni" "$(awk -F '\t' '$1 == "resourcepacks" { print $2 }' <<< "$righe")") && [ -n "$nuove_opzioni" ] || muori "Non riesco a leggere le opzioni del gioco (options.txt). Avvisa su Discord."
+  [ -f "$gioco/config/cobblemarket-client.json" ] && cm_vecchio=$(cat "$gioco/config/cobblemarket-client.json")
+  cm_nuovo=$(js cobblemarket "$cm_vecchio") || cm_nuovo="SKIP"
 
   # Da qui si tocca il gioco: tutto è già scaricato e controllato
   trap '' INT
@@ -174,6 +192,11 @@ principale() {
   [ -f "$gioco/versions/$id/$id.json" ] || salva "$gioco/versions/$id/$id.json" "$fabric"
   salva "$profili" "$nuovi_profili"
   salva "$gioco/options.txt" "$nuove_opzioni"
+  if [ "$cm_nuovo" != "SKIP" ]; then
+    mkdir -p "$gioco/config" || muori "Non riesco a creare la cartella config."
+    [ -f "$gioco/config/cobblemarket-client.json" ] && { mkdir -p "$RISERVA/config" && cp "$gioco/config/cobblemarket-client.json" "$RISERVA/config/"; }
+    salva "$gioco/config/cobblemarket-client.json" "$cm_nuovo"
+  fi
   while IFS=$'\t' read -r cartella nome sha1 byte url; do
     uguale "$gioco/$cartella/$nome" "$sha1" || muori "Controllo finale non riuscito su $nome. Riprova."
   done <<< "$righe"
