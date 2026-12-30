@@ -26,14 +26,15 @@
 <main id="contenuto">
 <div class="titolo" style="--scena:url(img/scena-allenatori.webp)"><h1>Che cosa si fa</h1><p>Sei entrato e non sai da che parte andare? Qui c'è un giro da seguire, e che cosa trovi lungo la strada.</p></div>
 <div class="corpo">
-<nav class="sezioni" id="sezioni" aria-label="Sezioni di questa pagina"><a href="#percorso">Da dove comincio</a><a href="#meridian">MERIDIAN</a><a href="#regni">I 4 regni</a><a href="#kelpwater">Kelpwater</a><a href="#filmati">Filmati</a><a href="#resto">Tutto il resto</a></nav>
+<nav class="sezioni" id="sezioni" aria-label="Sezioni di questa pagina"><a href="#percorso">Da dove comincio</a><a href="#campo">Campo della Rosa</a><a href="#meridian">MERIDIAN</a><a href="#regni">I 4 regni</a><a href="#kelpwater">Kelpwater</a><a href="#filmati">Filmati</a><a href="#resto">Tutto il resto</a></nav>
 <section class="sez" id="percorso">
 <h2>Da dove comincio, e poi?</h2>
 <p>Non c'è un ordine obbligato. Questo è un giro che funziona, se non sai da che parte andare.</p>
 <ol class="percorso">
 <li><h3>La prima ora</h3>
 <p>Premi <kbd>M</kbd> e scegli il primo Pokémon. Con <kbd>R</kbd> lo fai uscire, e con lo stesso tasto cominci una lotta contro un selvatico. Parti nella <strong>Sala d'Origine (Spawn Hall)</strong> a X -48, Z 144, in modalità avventura: lì trovi cura, PC, venditore della tessera allenatore, negozio CobbleDollars, leggio del Distortion Splicer, viaggi rapidi verso Saltmere, Lega 2026, Torre Lotta e Prove Lotta, e l'altare di respec. Le Poké Ball si comprano anche nei villaggi a 50 CobbleDollars l'una. Per arrivare a un villaggio puoi usare anche la <strong>waystone Spawn</strong> davanti all'ingresso sud (X -50, Z 162) e scegliere <strong>VIllaggio dietro a quello con torre</strong>. Resta vicino al punto di partenza finché è giorno: al buio alcuni Pokémon attaccano per primi.</p>
-<p><a href="domande.html#inizio">I primi passi, uno per uno</a> · <a href="domande.html#spawn-hall">La Spawn Hall</a> · <a href="domande.html#curare">Come curo i Pokémon</a></p></li>
+<p>Appena fuori dall'ingresso sud c'è il <strong>Campo della Rosa</strong>: ogni giorno tre missioni pagate in soldi e caramelle esperienza, e una storia con avversari dal livello 5 al 40.</p>
+<p><a href="#campo">Il Campo della Rosa</a> · <a href="domande.html#inizio">I primi passi, uno per uno</a> · <a href="domande.html#spawn-hall">La Spawn Hall</a> · <a href="domande.html#curare">Come curo i Pokémon</a></p></li>
 <li><h3>Una casa e una squadra</h3>
 <p>Metti insieme sei Pokémon e trovati un posto. Una waystone a casa ti fa tornare subito da lontano, gratis. Costruisci un <strong>Condividi Esperienza</strong>: così crescono anche i Pokémon che non lottano. Nel banco da lavoro:</p>
 <table class="banco" aria-label="Ricetta del Condividi Esperienza, come nel banco da lavoro"><tbody>
@@ -59,6 +60,37 @@
 <p>Con Diamante/Perla il limite arriva a 66 davanti alla Campionessa, con Radical Red a 85. Finita la serie sale a 100. A quel punto ci sono i raid a 5 e 6 stelle, l'iperspazio, i piani alti della Torre e la caccia ai leggendari, che stanno a più di 5000 blocchi dal punto di partenza.</p>
 <p><a href="domande.html#leggendari">Leggendari</a> · <a href="domande.html#iperspazio">Iperspazio</a> · <a href="domande.html#torre">Torre</a></p></li>
 </ol>
+</section>
+<section class="sez" id="campo">
+<h2>Il Campo della Rosa, per chi inizia</h2>
+<img class="fig" src="img/scena-campo.webp" width="466" height="370" loading="lazy" alt="Illustrazione a cubi di un accampamento con tende a righe, un fuoco e una bacheca, davanti al portico di pietra della Sala d'Origine">
+<p>Esci dalla Sala d'Origine dall'ingresso sud, quello con la waystone <strong>Spawn</strong>, e scendi di qualche passo: verso X -52, Z 180 c'è un accampamento con le tende e un fuoco. Lì vive un gruppo di risvegliati arrivati poco prima di te. Come nella Sala, sei in modalità avventura: le missioni si fanno fuori, nel mondo.</p>
+<ul><li><strong>Ada</strong> tiene la bacheca: ti dà le missioni del giorno e ti paga quando le hai finite.</li>
+<li><strong>Milo</strong> sfida chiunque passi. Si può battere dal primo giorno, e poi chiedergli una rivincita al giorno.</li></ul>
+<h3 id="missioni">Le missioni del giorno</h3>
+<ol><li>Fai clic sulla <strong>bacheca</strong>: in chat compaiono <strong>9 proposte</strong>, tre Facili, tre Medie e tre Lunghe. C'è di tutto: catturare, lottare, minare, coltivare, pescare, portare qualcosa a una tappa.</li>
+<li>Scegli <strong>una missione per fascia</strong> facendo clic sul link in chat. La scelta vale per tutto il giorno, e le tre fasce puoi prenderle in momenti diversi.</li>
+<li>Mentre giochi, sopra la barra vedi a che punto sei (per esempio «Carbone 9/16»). Quando finisci senti un suono.</li>
+<li>Torna da <strong>Ada</strong> e parlaci per ritirare il premio. Non serve correre: quello che hai finito resta da parte e te lo dà anche giorni dopo.</li></ol>
+<p>Da qualsiasi posto puoi scrivere <code>/trigger nov_bacheca</code> per vedere che cosa hai preso, a che punto sei e che cosa ti aspetta da Ada.</p>
+<div class="tab"><table class="stretta"><thead><tr><th>Quando</th><th>Premio</th></tr></thead><tbody>
+<tr><td>Missione Facile</td><td>6.000 CobbleDollars</td></tr>
+<tr><td>Missione Media</td><td>12.000 CobbleDollars</td></tr>
+<tr><td>Missione Lunga</td><td>18.000 CobbleDollars</td></tr>
+<tr><td>La prima che finisci nel giorno</td><td>1 Caramella Esperienza M</td></tr>
+<tr><td>La seconda</td><td>1 Caramella Esperienza L</td></tr>
+<tr><td>La terza</td><td>1 Caramella Esperienza XL e 3 vitamine a scelta</td></tr>
+<tr><td>7 giorni con tutte e tre</td><td>1 Caramella Esperienza XL in più e 1 Ability Patch</td></tr>
+</tbody></table></div>
+<ul><li>Un giorno intero vale 36.000 CobbleDollars, le tre caramelle e le vitamine, in circa un'ora. Con dieci minuti fai una Facile e porti a casa 6.000 e una caramella M.</li>
+<li><strong>La serie di 7 giorni</strong> conta i giorni in cui le finisci tutte e tre. Un giorno saltato si perdona; due di fila la fanno ripartire da zero.</li>
+<li><strong>Il giorno nuovo</strong> comincia alle <strong>5:00 del mattino</strong> (alle 6:00 con l'ora legale). Le missioni lasciate a metà si perdono, quelle finite e non ritirate no.</li>
+<li>Le proposte sono le stesse per tutti: si possono fare in due, ognuno con i suoi conteggi e i suoi premi.</li></ul>
+<h3 id="tre-strade">Tre strade dal Campo</h3>
+<p>Al Campo manca qualcuno. Tre di loro sono partiti giorni fa, ognuno su una strada diversa, e non sono tornati. Ada non può lasciare il Campo: chiede a te di andare a vedere. Le frecce piantate da Milo indicano da che parte sono andati, e le strade si fanno nell'ordine che vuoi.</p>
+<p><strong>Che cosa ti serve:</strong> anche solo il primo Pokémon. Gli allenatori che incontri si adattano alla tua squadra, dal livello 5 al 40, e le prime lotte sono a due Pokémon. Chi è già forte la gioca lo stesso: oltre il 40 gli avversari restano al 40.</p>
+<p><strong>Come si comincia:</strong> parla con Ada, al Campo. Se perdi non perdi niente.</p>
+<p>È una storia corta e a parte, legata a <a href="#meridian">MERIDIAN</a> senza svelarne niente: si può giocare prima del primo capitolo.</p>
 </section>
 <section class="sez" id="meridian">
 <h2>MERIDIAN, la storia del server</h2>
